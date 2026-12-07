@@ -1,0 +1,17 @@
+{
+  "sha256": "2ddd6167f46ee67bf030a97832076d133168c8f269738e9637635f2717945e2a",
+  "zip": "qualification/generator/artifacts/electron-generated-example/out/make/zip/win32/x64/Lopsta Electron Qualification-win32-x64-0.1.0.zip",
+  "entries": [
+    {
+      "sha256": "bfc54f30e693a934db9e10416b82b6917ed6c40a0ce9d3e902f8c93482091f6a",
+      "path": "Lopsta Electron Qualification.exe",
+      "matchesTestedPackage": true
+    },
+    {
+      "sha256": "10ce6be31d70453d886741207ef202fd4ad5b66c336f70e6369b2b78e9eb3e2e",
+      "path": "resources/app.asar",
+      "matchesTestedPackage": true
+    }
+  ],
+  "bytes": 158203242
+}

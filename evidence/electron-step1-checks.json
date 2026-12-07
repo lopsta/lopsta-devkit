@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-11-19T22:12:06.027Z",
+  "status": "candidate",
+  "execution": "outside sandbox; local tests require loopback HTTP",
+  "checks": [
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "stdout": "\n> test-lopsta-devkit@0.1.0 test\n> node --test tests/*.test.mjs\n\n✔ local CLI resolves known IDs and public APIs without the sibling CLI (363.0154ms)\n✔ local CLI rejects other repositories and unsupported publication commands (136.5253ms)\n✔ candidate preview does not write; invalid validation levels cannot pass (120.3692ms)\n✔ vendored validators and Kantoor snapshot match their captured byte hashes (23.2429ms)\n✔ CLI refuses a junction-backed wiki before index generation (73.3632ms)\n✔ interrupted downloads resume only missing ranges and publish after hash verification (118.6861ms)\n✔ corrupt checkpointed ranges are downloaded again (63.5889ms)\n✔ preallocated legacy partial files are not mistaken for completed models (32.0342ms)\n✔ wrong Content-Range is rejected even when response length matches (15.707ms)\n✔ transient HTTP errors are retried (45.1897ms)\n✔ incorrect final SHA-256 never publishes a model and resets checkpoints (37.5896ms)\n✔ fully downloaded partial files are published without downloading again (6.4932ms)\n✔ corrupt published models are preserved separately and repaired (41.5124ms)\n✔ counts tasks without changing the input (1.0037ms)\n✔ empty list is valid (0.1094ms)\n✔ invalid inputs fail explicitly (0.3609ms)\nℹ tests 16\nℹ suites 0\nℹ pass 16\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 799.6598\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "command": "npm run lint:syntax",
+      "exitCode": 0,
+      "stdout": "\n> test-lopsta-devkit@0.1.0 lint:syntax\n> node scripts/check-js.mjs\n\n{\n  \"ok\": true,\n  \"checked\": 26,\n  \"failures\": []\n}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "command": "npm run index:check",
+      "exitCode": 0,
+      "stdout": "\n> test-lopsta-devkit@0.1.0 index:check\n> node scripts/devkit.mjs wiki index --check\n\n{\n  \"ok\": true,\n  \"changed\": []\n}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "command": "node bin/devkit.mjs docs validate",
+      "exitCode": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"checks\": [\n    {\n      \"name\": \"wiki-content\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"name\": \"jsdoc-ast\",\n      \"ok\": true,\n      \"details\": []\n    }\n  ],\n  \"errors\": []\n}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "command": "node bin/devkit.mjs doctor",
+      "exitCode": 2,
+      "stdout": "[\n  {\n    \"component\": \"node\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 v24.22.1\"\n  },\n  {\n    \"component\": \"npm\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 11.19.1\"\n  },\n  {\n    \"component\": \"codex\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 Codex CLI\"\n  },\n  {\n    \"component\": \"qmd\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"spawnSync qmd ENOENT\"\n  },\n  {\n    \"component\": \"git\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 git version 2.51.0.windows.1\"\n  },\n  {\n    \"component\": \"git-repository\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Project is not a Git repository; task worktrees cannot run\"\n  },\n  {\n    \"component\": \"approved-electron-profile\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No approved Forge/Redux profile available\"\n  },\n  {\n    \"component\": \"original-ipc-source\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No original IPC snapshot supplied\"\n  },\n  {\n    \"component\": \"ipc-electron-integration\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Original contract characterization does not establish an Electron runtime/release acceptance\"\n  },\n  {\n    \"component\": \"windows-sandbox-verification\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Detected win32 10.0.26200; independent OS boundary and human-identity evidence missing\"\n  },\n  {\n    \"component\": \"v3-playwright-storybook\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No verified component interaction and screenshot-baseline evidence supplied\"\n  }\n]\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "command": "node bin/devkit.mjs wiki validate --level complete",
+      "exitCode": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"count\": 7,\n  \"errors\": []\n}\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "command": "node scripts/qmd-check.mjs",
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "node:internal/modules/package_json_reader:126\r\n  const parsed = modulesBinding.readPackageJSON(\r\n                                ^\r\n\r\nError: Cannot read package config \\\\?\\D:\\engineering\\2026\\11__November\\test-lopsta-devkit\\node_modules\\yaml\\package.json: unknown error.\r\n    at Object.read (node:internal/modules/package_json_reader:126:33)\r\n    at _readPackage (node:internal/modules/cjs/loader:524:55)\r\n    at resolveExports (node:internal/modules/cjs/loader:750:15)\r\n    at Module._findPath (node:internal/modules/cjs/loader:821:31)\r\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1557:27)\r\n    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)\r\n    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)\r\n    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)\r\n    at Module._load (node:internal/modules/cjs/loader:1341:5)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {\r\n  code: 'ERR_INVALID_PACKAGE_CONFIG'\r\n}\r\n\r\nNode.js v24.22.1\r\n",
+      "error": null
+    },
+    {
+      "command": "node scripts/qmd-check.mjs",
+      "exitCode": 2,
+      "stdout": "qmd-config: BLOCKED (configuration or YAML dependency missing/unreadable)\n",
+      "stderr": "",
+      "error": null,
+      "rerunAfter": "Handle unreadable YAML dependency as explicit blocker"
+    },
+    {
+      "command": "node --check scripts/qmd-check.mjs",
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": "",
+      "error": null,
+      "rerunAfter": "Handle unreadable YAML dependency as explicit blocker"
+    }
+  ]
+}

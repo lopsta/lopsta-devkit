@@ -1,0 +1,206 @@
+{
+  "source": "D:\\engineering\\2026\\11__November\\lopsta-kantoor",
+  "capturedAt": "2026-11-19T22:07:42.616Z",
+  "status": "candidate",
+  "method": "read-only byte copies; no source commands executed",
+  "runtimeVerified": false,
+  "files": [
+    {
+      "path": "package.json",
+      "bytes": 3354,
+      "sha256": "7e09ae8eb9c859d21cb0ad1cf85daf18fac2392c80b434f29eb238e727d77dca"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 265706,
+      "sha256": "cefe2b3f4893e62f995ea4277c34a151d544e416ded4a5b96498e14371becd36"
+    },
+    {
+      "path": "vite.config.js",
+      "bytes": 318,
+      "sha256": "4e61c9eb137aa13ac728b03640896e10c8409ffba89a9fe168ad5b9bb9677f99"
+    },
+    {
+      "path": "scripts/build.js",
+      "bytes": 279,
+      "sha256": "8cc2de3956692bee8004bf375dd80dd3d25b4becac21f4108c5b8c0a30a6c595"
+    },
+    {
+      "path": "scripts/start.js",
+      "bytes": 286,
+      "sha256": "baa500b89a79e35108683ec49be8dc8908423c6d2e535baf5a38cd77f6093e3e"
+    },
+    {
+      "path": "src/main/desktop.js",
+      "bytes": 7293,
+      "sha256": "f06d4ad3b6f8344f2d23af8d0b06e6a70aba9eb83174df20da8c7fba29336839"
+    },
+    {
+      "path": "src/preload.cjs",
+      "bytes": 260,
+      "sha256": "70a5f91b66e7b132fbe3072853c9c7f63ba366a088f8495b941236a7d5c4aec6"
+    },
+    {
+      "path": "src/renderer/ipc/client.js",
+      "bytes": 1146,
+      "sha256": "bee7866dd7393be8070f5bdfa8ba4714f608575a6b5a171772e2b41a1a61df09"
+    },
+    {
+      "path": "src/renderer/state/WorkspaceProvider.jsx",
+      "bytes": 1859,
+      "sha256": "841cba6b1e5c389a41413b950a8e0fc89cbb5e1427ef49f07e545d73c350e420"
+    },
+    {
+      "path": "docs/ipc.md",
+      "bytes": 702,
+      "sha256": "e6a872451e3a675aa471f4445c5e0684de55e031ca52ea83fec5045429e8bdc8"
+    },
+    {
+      "path": "docs/state.md",
+      "bytes": 601,
+      "sha256": "932ef439a6878a267f092fa88a1ccd24f353cdf7ce9bef8c33bd9fdb227ef50f"
+    },
+    {
+      "path": "docs/security.md",
+      "bytes": 1283,
+      "sha256": "62d59197493f426209397a01a5ab69327ec12a52aed430d7f924c943b7298f0c"
+    },
+    {
+      "path": "docs/PRUEFNACHWEIS.md",
+      "bytes": 3719,
+      "sha256": "be5bf52d2a047a0469a63e5043b4cf1e078b5fcb8508e8a592408f4038a6f8c6"
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 1309,
+      "sha256": "6a57b5c2c6eae6acf83377c069814d274852d5728a4008aa30e12056612db8a9"
+    },
+    {
+      "path": "vendor/lopsta-electron-ipc-0.1.0.tgz",
+      "bytes": 22487,
+      "sha256": "a449a2887e83302956f3dedaa2677a5a671ca1b8ca7d3c8186c84c38c2062768"
+    }
+  ],
+  "versions": {
+    "@lopsta/docx-template": {
+      "declared": "0.1.0",
+      "resolved": null
+    },
+    "@lopsta/electron-ipc": {
+      "declared": "file:vendor/lopsta-electron-ipc-0.1.0.tgz",
+      "resolved": "0.1.0"
+    },
+    "@lopsta/lopsta-guid": {
+      "declared": "file:vendor/lopsta-lopsta-guid-0.1.0.tgz",
+      "resolved": "0.1.0"
+    },
+    "@lopsta/mcp": {
+      "declared": "0.2.0",
+      "resolved": null
+    },
+    "@lopsta/print": {
+      "declared": "0.1.0",
+      "resolved": null
+    },
+    "@lopsta/settings": {
+      "declared": "file:vendor/lopsta-settings-0.1.0.tgz",
+      "resolved": "0.1.0"
+    },
+    "@lopsta/timesheet": {
+      "declared": "file:vendor/lopsta-timesheet-0.2.0.tgz",
+      "resolved": "0.2.0"
+    },
+    "ajv": {
+      "declared": "8.20.0",
+      "resolved": "8.20.0"
+    },
+    "decimal.js": {
+      "declared": "10.6.0",
+      "resolved": "10.6.0"
+    },
+    "docx": {
+      "declared": "9.15.1",
+      "resolved": "9.15.1"
+    },
+    "@emotion/react": {
+      "declared": "11.14.0",
+      "resolved": "11.14.0"
+    },
+    "@emotion/styled": {
+      "declared": "11.14.1",
+      "resolved": "11.14.1"
+    },
+    "@iconify-icons/line-md": {
+      "declared": "2.0.0",
+      "resolved": "2.0.0"
+    },
+    "@iconify/react": {
+      "declared": "6.0.2",
+      "resolved": "6.0.2"
+    },
+    "@lopsta/cosmos": {
+      "declared": "file:.cosmos/vendor/lopsta-cosmos-4.0.1.tgz",
+      "resolved": "4.0.1"
+    },
+    "@mui/material": {
+      "declared": "9.4.0",
+      "resolved": "9.4.0"
+    },
+    "@vitejs/plugin-react": {
+      "declared": "6.1.1",
+      "resolved": "6.1.1"
+    },
+    "electron": {
+      "declared": "44.3.0",
+      "resolved": "44.3.0"
+    },
+    "electron-builder": {
+      "declared": "26.15.3",
+      "resolved": "26.15.3"
+    },
+    "esbuild": {
+      "declared": "0.28.2",
+      "resolved": "0.28.2"
+    },
+    "eslint": {
+      "declared": "10.9.1",
+      "resolved": "10.9.1"
+    },
+    "eslint-plugin-react-hooks": {
+      "declared": "7.1.1",
+      "resolved": "7.1.1"
+    },
+    "eslint-plugin-react-refresh": {
+      "declared": "0.5.6",
+      "resolved": "0.5.6"
+    },
+    "globals": {
+      "declared": "17.12.0",
+      "resolved": "17.12.0"
+    },
+    "playwright": {
+      "declared": "1.55.0",
+      "resolved": "1.55.0"
+    },
+    "prettier": {
+      "declared": "3.9.6",
+      "resolved": "3.9.6"
+    },
+    "react": {
+      "declared": "19.3.0",
+      "resolved": "19.3.0"
+    },
+    "react-dom": {
+      "declared": "19.3.0",
+      "resolved": "19.3.0"
+    },
+    "react-router-dom": {
+      "declared": "7.18.3",
+      "resolved": "7.18.3"
+    },
+    "vite": {
+      "declared": "8.2.2",
+      "resolved": "8.2.2"
+    }
+  }
+}

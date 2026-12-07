@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scope": "Bounded Windows x64 Electron qualification candidate",
+  "normativeApproval": false,
+  "reviewer": "independent agent /root/review_qualification",
+  "blockingFindings": [],
+  "resolvedFindings": [
+    "HashRouter document trust with exact remaining URL and main-frame binding",
+    "Explicit Forge main/preload targets",
+    "Development-only React Refresh CSP exception",
+    "Original IPC bundled for Forge packaging",
+    "Documented supported stage list"
+  ],
+  "independentChecks": [
+    "2/2 qualification Node tests passed",
+    "11 API/syntax source files and 3 config syntax files passed",
+    "21 current source hashes match evidence",
+    "7 check records match actual exit codes and timestamps",
+    "Pinned devDependencies match resolved lockfile versions",
+    "IPC archive matches reference snapshot",
+    "ZIP hash matches manifest; EXE and app.asar entries match tested unpacked package"
+  ],
+  "reviewedExecutionEvidence": [
+    "Lockfile npm ci success",
+    "Forge package and make success",
+    "Built and packaged real Electron runtime success",
+    "Development startup and owned process cleanup success"
+  ],
+  "nonBlockingFindings": [
+    "Event tests use fixed 100 ms settling waits; bounded event-based waits would be more robust"
+  ],
+  "limitations": [
+    "No F3 approval",
+    "Windows x64 only",
+    "No installer/signing",
+    "No full governance/OS isolation assessment",
+    "No business application acceptance",
+    "Screenshots are visual smoke evidence; final state comes from DOM assertions",
+    "Eight deferred findings remain open"
+  ],
+  "recordedAt": "2026-12-01T20:45:22.521Z"
+}

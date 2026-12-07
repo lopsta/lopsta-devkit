@@ -1,0 +1,14 @@
+{
+  "name": "Kleines Aufgaben-Testwiki",
+  "status": "candidate",
+  "governanceVersion": "0.2.0-candidate",
+  "resourceSchemaVersion": "0.2.0",
+  "canonicalCategories": [
+    "document",
+    "code",
+    "visual",
+    "action"
+  ],
+  "sourceDevkit": "../lopsta-devkit-v0.2",
+  "purpose": "Lokales Lern- und Testbeispiel; keine normative Governance"
+}

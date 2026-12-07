@@ -1,0 +1,56 @@
+# v0.2 – Korrekturkandidat vom 17. November 2026
+
+Auftrag: die Befunde F-01 bis F-10 des Architekturreviews schrittweise korrigieren.
+Maßgeblich bleiben K-01 bis K-10 und M-01 bis M-04. Dieser Bericht und die
+Implementierung erteilen keine normative Freigabe. Die acht zurückgestellten
+Erstbefunde bleiben offen.
+
+## Bearbeitungsstand
+
+| Befund | Ergebnis | Nachweis / verbleibende Grenze |
+|---|---|---|
+| F-01 Gesamtvollständigkeit | Weiterhin nicht erreicht | Die nachstehenden offenen Punkte verhindern eine vollständige Produktivabnahme. |
+| F-02 Artefaktauflösung | Korrigiert | `loadWiki` prüft deklarierte Artefaktpfade auf Existenz, Workspacegrenze und Symlinks/Junctions. Fehlende Quellen und Traversal werden zurückgewiesen. |
+| F-03 Ergebnisintegration | Implementiert und lokal getestet | `ACCEPTED` verlangt eine Integrationsquittung. Der reale Git-Adapter übernimmt geprüfte Bytes per Fast-forward; task B erhält den integrierten Stand von task A. Fremder Index, Quelländerung nach Review, schmutziger/veränderter Zielstand und geschützte Pfade werden abgewiesen. |
+| F-04 API-Erschließung | Berichtete Blindstellen korrigiert | Exportlisten, lokale Aliase, Arrow-Funktionen, Klassenmitglieder und direkte Objektmethoden werden geprüft. Unaufgelöste Reexports und dynamische Funktionszuweisungen erzeugen Reviewbedarf statt eines stillen Erfolgs. Paketquellen werden bei D1 mitgeprüft. API-Namensuche liefert Ressource, Quelldatei und Zeile. Kein Anspruch auf vollständige dynamische JavaScript-Analyse. |
+| F-05 Platzhalter | Korrigiert; semantische Dokumentation bleibt Reviewaufgabe | `...`, `…` und kommentarleere Abschnitte bestehen `complete` nicht mehr. Generische Texte werden dadurch nicht automatisch fachlich richtig; bestehende Ressourcen benötigen weiterhin D2. |
+| F-06 Windows npm | Korrigiert | npm wird über seinen JavaScript-Einstieg mit Node gestartet, niemals durch interpolierte Shell-Strings. Test-Runner, doctor und Abnahmeskript verwenden dieselbe Auflösung. |
+| F-07 lauffähiges Electron-Projekt | Sicher gesperrt, nicht fertiggestellt | Ein Profil allein erzeugt kein fehlerhaftes Projekt mehr. Dry-run nennt fehlende Vorlage, Lockfile und IPC-Integration; der Schreibmodus verweigert diese unvollständige Lieferung. Ein qualifizierter Forge/Redux-Stand fehlt weiterhin. |
+| F-08 externe Nachweise | Teilweise vorangekommen | Kantoor-IPC-Original liegt nun als gehashte Referenz vor und wurde charakterisiert. Windows-Junction-Schutz wurde tatsächlich getestet. OS-Isolation gegen beliebige Agenten, Identitäten, QMD, echter Codex-Planlauf und Electron/V3-Abnahme bleiben offen. |
+| F-09 Parser-/Werkzeugvorschläge | Offen | Kein stillschweigender Wechsel des Ressourcenformats oder der Governance. YAML-Teilparser und Markdown-Auswertung bleiben begrenzt. Allgemeines ESLint/Prettier fehlt. Der betreffende Plan ist weiterhin ein Vorschlag, keine Freigabe. |
+| F-10 Nachweisqualität | Korrigiert | doctor prüft Prozess-Exitcodes, erkennt npm korrekt, nennt die tatsächliche OS-Version und beendet sich bei offenen Blockern mit Exit 2. Aktuelle Prüfungen werden erneut protokolliert. |
+
+## Kantoor als IPC-Referenz
+
+Quelle: `E:/engineering/2026/11__November/lopsta-kantoor`.
+Die Referenz wurde ausschließlich gelesen. `scripts/import-kantoor-reference.mjs`
+kopiert ausgewählte Belege und das vorhandene IPC-Paket nach
+`vendor/kantoor-reference`. `provenance.json` enthält Herkunft, Dateipfade und
+SHA-256-Prüfsummen. Das private Originalpaket ist unverändert; dessen historischer
+Testbericht wird nicht als hier erneut ausgeführter Test ausgegeben.
+
+Nachgewiesener Originalvertrag:
+
+- Paket `@lopsta/electron-ipc` 0.1.0; Transportkanal `lopsta:ipc`.
+- Endpoint-Routen in `META.ENDPOINT.ROUTE`; QUERY/COMMAND/EVENT mit PENDING.
+- Exakt META/OPTIONS/PAYLOAD, JSON-Grenzen und strukturierte Antworten mit REQUEST_ID.
+- EndpointRegistry mit expliziten Typen, Request-/Responsevalidatoren und optionaler Autorisierung.
+- TrustedRendererRegistry prüft die echte Senderidentität und URL.
+
+`tests/ipc-original.test.mjs` prüft diese ausgewählten Verträge sowie die kopierten
+Dateihashes. Electron-Objekte werden in diesen Tests durch Transportadapter ersetzt;
+das ist keine Electron-Laufzeitabnahme und keine umfassende Originaltestsuite.
+
+Der IPC-Generator erzeugt jetzt eine Registrierung für die originale EndpointRegistry
+und keine eigenständige Kanal-/Envelope-Implementierung. Er benötigt weiterhin einen
+extern freigegebenen Vertragsnachweis, gebunden an Paketversion, Kanal und Archivhash.
+Synthetische Freigabedaten in Tests sind ausschließlich Test-Fixtures.
+
+Das ältere Paket unter `packages/electron-ipc` ist ein inkompatibles, nicht freigegebenes
+Beispiel. Es wird weder als Originalpaket übernommen noch vom korrigierten Generator
+angesprochen. Ein produktiver Ersatz ist ein gesonderter, menschlich freizugebender
+Migrationsvorgang; die öffentliche Originalschnittstelle wurde nicht verändert.
+
+Der Benutzer hat ausdrücklich entschieden: **Forge und Redux Toolkit beibehalten;
+Kantoor ausschließlich als IPC-Referenz verwenden.** Die beobachteten Kantoor-Versionen
+in

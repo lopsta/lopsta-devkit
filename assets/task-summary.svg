@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+<title id="title">Aufgabenübersicht – V1-Konzept</title><desc id="desc">Drei Aufgaben: zwei offen und eine erledigt. Statische Konzeptskizze ohne Interaktion.</desc>
+<rect width="800" height="420" fill="#f3f5f8"/><rect x="40" y="40" width="720" height="340" rx="20" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="72" y="95" font-size="28" font-weight="700" fill="#17283b">Meine Aufgaben</text><text x="72" y="128" font-size="16" fill="#526273">Statische V1-Konzeptskizze · kein verbindlicher UI-Standard</text>
+<rect x="72" y="164" width="200" height="115" rx="12" fill="#edf2f8"/><rect x="296" y="164" width="200" height="115" rx="12" fill="#fff3d9"/><rect x="520" y="164" width="200" height="115" rx="12" fill="#e3f4ec"/>
+<g font-size="16" fill="#34465a"><text x="96" y="197">Gesamt</text><text x="320" y="197">Offen</text><text x="544" y="197">Erledigt</text></g>
+<g font-size="44" font-weight="700" fill="#17283b"><text x="96" y="250">3</text><text x="320" y="250">2</text><text x="544" y="250">1</text></g>
+<text x="72" y="330" font-size="16" fill="#526273">Beispieldaten: examples/tasks.json</text></g></svg>

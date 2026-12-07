@@ -1,0 +1,92 @@
+{
+  "status": "generated-candidate",
+  "templateManifestSha256": "86f5e13da4000a3ad0166e583665ce1cc7b568e44a396a9a2c7abffea2208011",
+  "usage": "local-development",
+  "publicationVerified": false,
+  "sourceResourceId": "local-electron-qualification",
+  "sourceVersion": "0.1.0",
+  "name": "meine-electron-app",
+  "transformations": [
+    "package and lock root names",
+    "standalone README",
+    "omit DevKit-only helpers"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "934b6649a4a35e80f8b237872048b82681eaa6a22005ac010095062de585bb66"
+    },
+    {
+      "path": ".npmrc",
+      "sha256": "350cf0f4f75d51ea9e77aa8e2689247ec8a8c74199db6022b0f3bbe5a04942c8"
+    },
+    {
+      "path": "index.html",
+      "sha256": "7203801775df41d6a5d32e1279d0f25debb1700032b33e7b8aed7bca1382650d"
+    },
+    {
+      "path": "package.json",
+      "sha256": "51262b2a3145cb3438bfc815bb795c9c7c1893a341c50c897c97f9100a87e777"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "3628d3eee75ddaa4b40c4ca6e9d64dfcbaf563978e184a16aec20c4f6aaacb56"
+    },
+    {
+      "path": "scripts/dev-test.mjs",
+      "sha256": "027205d034ae17ee0b12a1d5f017d749b7e03eec530846402b9a14a7c8e198eb"
+    },
+    {
+      "path": "scripts/runtime-test.mjs",
+      "sha256": "9c8354faf5705528cb1a1b6d15dcc0560d61a77e28d318d63431ad6b786b846c"
+    },
+    {
+      "path": "src/endpoints.js",
+      "sha256": "bbd947393f02566104237507a25c95f3899e78caa188742bc266dc3939186d44"
+    },
+    {
+      "path": "src/main.js",
+      "sha256": "38536bca7cc7218283f89d78d4c2bb847c3813dbda19312b9ed55bcef1811703"
+    },
+    {
+      "path": "src/preload.js",
+      "sha256": "a7bd758bd41101f9dd7b5b8e2c091b854967eed19b861c63379bf9b51feeb124"
+    },
+    {
+      "path": "src/renderer-url.js",
+      "sha256": "9dfa2a439eb8660a8b3b8f3686e397213d9c7a77651c388ce1eff838c04ad9bc"
+    },
+    {
+      "path": "src/renderer.jsx",
+      "sha256": "41ca9b9f6f9ac54bc7b8d250efba8a542a4b276328f74598ff838810f9a0936c"
+    },
+    {
+      "path": "tests/ipc.test.mjs",
+      "sha256": "519f6d5d28f9ba17e98285ca7bd05b4913a5f6d1bbd5c2554743122ed59f9d46"
+    },
+    {
+      "path": "tests/renderer-url.test.mjs",
+      "sha256": "f7460b4b288bb555db575977fc0d1328f0ab32d0631d6b24fe93419a42949013"
+    },
+    {
+      "path": "vendor/lopsta-electron-ipc-0.1.0.tgz",
+      "sha256": "a449a2887e83302956f3dedaa2677a5a671ca1b8ca7d3c8186c84c38c2062768"
+    },
+    {
+      "path": "vite.main.config.mjs",
+      "sha256": "72fcae979bd0f0be0ea88dd61181e2290e48de03325c480faf226278b320a723"
+    },
+    {
+      "path": "vite.preload.config.mjs",
+      "sha256": "3253545dcd80a1e75374076b02d4097d5b428957b5c4d314d1eeeaa97bb934a9"
+    },
+    {
+      "path": "vite.renderer.config.mjs",
+      "sha256": "57c46df087dce939c923fb787885b8f42ee13dcf2bdd061713bf4df0c0d163c0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d2c6b6ca961f392769edc86bac1a62b2cc463ed8426d505469da3a4771967bb9"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "status": "candidate",
+  "technicalChecksPassed": true,
+  "productionPublication": false,
+  "testSigner": "fixture-human; no production identity",
+  "platform": "win32",
+  "arch": "x64",
+  "checks": {
+    "install": {
+      "path": "qualification/generator/artifacts/checks/install-2026-12-02T11-37-44-113Z.json",
+      "sha256": "97107d1bd3ad44ebb047a3303d139df73732b5994aa072df83ab220843b0ae68",
+      "exitCode": 0,
+      "startedAt": "2026-12-02T11:37:44.113Z",
+      "finishedAt": "2026-12-02T11:40:34.808Z"
+    },
+    "binary": {
+      "path": "qualification/generator/artifacts/checks/binary-2026-12-02T11-41-06-115Z.json",
+      "sha256": "dd150c1183b7194a88ee5d83d16eea9942d45e4d9a70048bb05c918b3a748c5e",
+      "exitCode": 0,
+      "startedAt": "2026-12-02T11:41:06.115Z",
+      "finishedAt": "2026-12-02T11:41:31.908Z"
+    },
+    "unit": {
+      "path": "qualification/generator/artifacts/checks/unit-2026-12-02T11-41-16-532Z.json",
+      "sha256": "1cd315aa7bddb74acd111a1845beb975a0172713bffb44f3aab63a5141a17d88",
+      "exitCode": 0,
+      "startedAt": "2026-12-02T11:41:16.532Z",
+      "finishedAt": "2026-12-02T11:41:22.755Z"
+    },
+    "package": {
+      "path": "qualification/generator/artifacts/checks/package-2026-12-02T11-41-30-595Z.json",
+      "sha256": "550d5639413a09982d24bbcd581c75c2622a7c09859d1907fbea7a378ab133b4",
+      "exitCode": 0,
+      "startedAt": "2026-12-02T11:41:30.595Z",
+      "finishedAt": "2026-12-02T11:42:01.321Z"
+    },
+    "built": {
+      "path": "qualification/generator/artifacts/checks/built-2026-12-02T11-42-09-872Z.json",
+      "sha256": "1818c4e78f9079e55057051b9578f2940cc2de47e72d0e18e6dd0020cb30b3ce",
+      "exitCode": 0,
+      "startedAt": "2026-12-02T11:42:09.872Z",
+      "finishedAt": "2026-12-02T11:42:15.005Z"
+    },
+    "packaged": {
+      "path": "qualification/generator/artifacts/checks/packaged-2026-12-02T11-44-21-296Z.json",
+      "sha256": "ec4e391a2cbc93144ff7ecd819a29a7b57462dfce67fa09d4860bec321d89dc0",
+      "exitCode": 0,
+      "startedAt": "2026-12-02T11:44:21.296Z",
+      "finishedAt": "2026-12-02T11:44:30.831Z"
+    },
+    "make": {
+      "path": "qualification/generator/artifacts/checks/make-2026-12-02T11-42-31-596Z.json",
+      "sha256": "0f6fa0413f2243098e9ede2ffbff484be860051db97bd7584af4802ad5e8583e",
+      "exitCode": 0,
+      "startedAt": "2026-12-02T11:42:31.596Z",
+      "finishedAt": "2026-12-02T11:43:38.423Z"
+    },
+    "development": {
+      "path": "qualification/generator/artifacts/checks/development-2026-12-02T11-44-34-102Z.json",
+      "sha256": "bcfafa4b5a8a85cf89c0f1d574080f8a680049adb453e0bac2443d6fcd3500e7",
+      "exitCode": 0,
+      "startedAt": "2026-12-02T11:44:34.102Z",
+      "finishedAt": "2026-12-02T11:44:40.946Z"
+    }
+  },
+  "sourceFiles": [
+    {
+      "path": "qualification/generator/generate.mjs",
+      "sha256": "9de5e6bdb8401f1e3b5bd9c54606cfa279a476d8188dcbd823491371cd4ff370"
+    },
+    {
+      "path": "qualification/generator/test-publication.mjs",
+      "sha256": "5f8c62ee1f44c309dbcff46823691f7931c6ad1a07a375cabb8d49aaaf31d25f"
+    },
+    {
+      "path": "qualification/generator/create-example.mjs",
+      "sha256": "b0b7b08dcc471ab947b05e1419c039e9ec91a637843ec77503cb0530202b15aa"
+    },
+    {
+      "path": "qualification/generator/check-example.mjs",
+      "sha256": "cbc590d8473159c6987884468ccdf0b62e199304f453b868d4d8d50f4d7eb4f5"
+    },
+    {
+      "path": "qualification/generator/README.md",
+      "sha256": "a15e0069b3935063ae49dbd12015d5eb084571df65a6f5b8bc192ba5834a9152"
+    },
+    {
+      "path": "tests/generator.test.mjs",
+      "sha256": "48cb15d68eae88cd0607ba6a30077981c4b957af089261eb65a8000553742bde"
+    }
+  ],
+  "generatedRecord": "qualification/generator/artifacts/electron-generated-example/generation.json",
+  "generatedFilesVerified": 19,
+  "artifacts": "evidence/electron-step5-artifacts.json",
+  "rootChecks": "evidence/electron-step5-root-checks.json",
+  "review": "evidence/electron-step5-review.json",
+  "failedAttempts": [
+    {
+      "path": "qualification/generator/artifacts/checks/install-2026-12-01T21-07-45-810Z.json",
+      "exitCode": 4294967295
+    }
+  ],
+  "limitations": [
+    "No productive signing host or protected publication store",
+    "Windows x64 only; no installer",
+    "Sample product name/UI retained",
+    "Development test leaves development bundles; run package before next built runtime test",
+    "Screenshots show rendering; DOM assertions establish final state",
+    "Eight deferred findings remain open"
+  ]
+}

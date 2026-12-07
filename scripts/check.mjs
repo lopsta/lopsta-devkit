@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const cli=path.join(root,'bin/devkit.mjs');
+const calls=[['tests',['--test','tests/*.test.mjs']],['wiki',[cli,'wiki','validate','--level','complete','--repo',root]],['indexes',[cli,'wiki','index','--check','--repo',root]],['docs',[cli,'docs','validate','--repo',root]],['section',[cli,'wiki','get','--id','DOC-TASKS-001','--section','substance','--repo',root]],['api-search',[cli,'wiki','search','--query','summarizeTasks','--repo',root]],['demo',['scripts/report.mjs']],['qmd',['scripts/qmd-check.mjs']]];
+const checks=calls.map(([id,args])=>{const r=spawnSync(process.execPath,args,{cwd:root,encoding:'utf8',shell:false});let ok=!r.error&&r.status===0;
+  if(ok&&id==='demo')ok=JSON.stringify(JSON.parse(r.stdout))===JSON.stringify({total:3,open:2,done:1});
+  if(ok&&id==='api-search')ok=JSON.parse(r.stdout).results.some(x=>x.id==='CODE-TASKS-001'&&x.api?.name==='summarizeTasks');
+  return {id,command:[process.execPath,...args],ok,exitCode:r.status,output:r.stdout??'',error:r.error?.message??r.stderr??''};});
+fs.mkdirSync(path.join(root,'evidence'),{recursive:true});fs.writeFileSync(path.join(root,'evidence/checks.json'),JSON.stringify({generatedAt:new Date().toISOString(),status:'candidate',checks},null,2)+'\n');
+console.log(checks.map(x=>x.id+': '+(x.ok?'PASS':'FAIL')).join('\n'));process.exitCode=checks.every(x=>x.ok)?0:1;

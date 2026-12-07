@@ -1,0 +1,75 @@
+{
+  "source": "D:\\engineering\\2026\\11__November\\lopsta-devkit-v0.2",
+  "status": "candidate",
+  "purpose": "Unchanged local runtime snapshot; no governance or release approval",
+  "files": [
+    {
+      "path": "src/security/paths.mjs",
+      "sha256": "35d6ace700e37840470b969a6632b99dab656084ea77e76751f52a96e81bc4cd"
+    },
+    {
+      "path": "src/tools/doctor.mjs",
+      "sha256": "0b1184320d16210699559b51c278bf78c554121edf5d44b9c12eb58e50efaec4"
+    },
+    {
+      "path": "src/tools/process.mjs",
+      "sha256": "8b957acaa5f90740e87b771e86907ffbfed35b8f2c8831d327eeb9f74d293c37"
+    },
+    {
+      "path": "src/wiki/contract.mjs",
+      "sha256": "c2cd8dd1dd46e89ba3ab1f265c7b74a829e79ec11de1175c7e4029f0f5128ac1"
+    },
+    {
+      "path": "src/wiki/create.mjs",
+      "sha256": "40d0995f89a77fe7d0e516eee7b8a1cad116ddfc6f0c9a549da12e8b4fea5069"
+    },
+    {
+      "path": "src/wiki/frontmatter.mjs",
+      "sha256": "0073b419c4977de622e34cf9725b2d39ffae0d3fd7d9383bf05d04950385ec14"
+    },
+    {
+      "path": "src/wiki/index.mjs",
+      "sha256": "716599768d0092d1fbd3a8886aab2609c0b0acf51d579eb0a786abc42b185d7a"
+    },
+    {
+      "path": "src/wiki/schema.mjs",
+      "sha256": "5d6b381fc224927aa9494505671195cf7979e24d84693f61a18efbe3a4ef9280"
+    },
+    {
+      "path": "src/wiki/search.mjs",
+      "sha256": "b7f64f7883e578067f3b87f48922c6784087e00daf950879b7e1cf543dceeb71"
+    },
+    {
+      "path": "src/wiki/sections.mjs",
+      "sha256": "0177def9616b45ded9f1728a7348f2cae6c8af1b7c771f9819802a0bb172469c"
+    },
+    {
+      "path": "src/wiki/store.mjs",
+      "sha256": "4cd32bab3b23f6b9217620f6feafc92d33ed00e76305c7650279089b127428fe"
+    },
+    {
+      "path": "src/docs/api.mjs",
+      "sha256": "e6be79efc9a958dc86da7b4eb508c5e4d2ebe68107d1276a4460f46f50e70059"
+    },
+    {
+      "path": "src/docs/d1.mjs",
+      "sha256": "783bf5f27e43f37d36f1116076bbdcc7f0c894949c595b7006f002cff4e0f864"
+    },
+    {
+      "path": "vendor/typescript/typescript.cjs",
+      "sha256": "dd17428736a07e1db1a138d8a14295ddb2699ba780ee15038acdd2c6da5373a0"
+    },
+    {
+      "path": "vendor/typescript/LICENSE.txt",
+      "sha256": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47"
+    },
+    {
+      "path": "vendor/typescript/VERSION.txt",
+      "sha256": "8d051f489bcda0c465d05511b526f187cfd4d60cffde7fae12a90cc1ddba853e"
+    },
+    {
+      "path": "package.json",
+      "sha256": "b4f4a1635ffea8320c908e563aa55cc91ae2d79175fd91a36f1c707bc29b60e2"
+    }
+  ]
+}

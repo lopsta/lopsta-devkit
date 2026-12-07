@@ -1,0 +1,74 @@
+{
+  "recordedAt": "2026-12-01T20:43:34.929Z",
+  "checks": [
+    {
+      "command": "npm run lint:syntax",
+      "result": {
+        "chunk_id": "545c73",
+        "wall_time_seconds": 10.0070481,
+        "session_id": 48735,
+        "original_token_count": 61,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\nnpm notice run test-lopsta-devkit@0.1.0 lint:syntax\nnpm notice run node scripts/check-js.mjs\n{\n  \"ok\": true,\n  \"checked\": 26,\n  \"failures\": []\n}\n",
+        "exit_code": 0
+      }
+    },
+    {
+      "command": "npm run index:check",
+      "result": {
+        "chunk_id": "2bfe24",
+        "wall_time_seconds": 9.6274066,
+        "exit_code": 0,
+        "original_token_count": 61,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\nnpm notice run test-lopsta-devkit@0.1.0 index:check\nnpm notice run node scripts/devkit.mjs wiki index --check\n{\n  \"ok\": true,\n  \"changed\": []\n}\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs docs validate",
+      "result": {
+        "chunk_id": "97d2bf",
+        "wall_time_seconds": 2.38924,
+        "exit_code": 0,
+        "original_token_count": 77,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"ok\": true,\n  \"checks\": [\n    {\n      \"name\": \"wiki-content\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"name\": \"jsdoc-ast\",\n      \"ok\": true,\n      \"details\": []\n    }\n  ],\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs doctor",
+      "result": {
+        "chunk_id": "dbea20",
+        "wall_time_seconds": 0,
+        "exit_code": 1,
+        "original_token_count": 385,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n[\n  {\n    \"component\": \"node\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 v24.22.1\"\n  },\n  {\n    \"component\": \"npm\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 11.19.1\"\n  },\n  {\n    \"component\": \"codex\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 Codex CLI\"\n  },\n  {\n    \"component\": \"qmd\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"spawnSync qmd ENOENT\"\n  },\n  {\n    \"component\": \"git\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 git version 2.51.0.windows.1\"\n  },\n  {\n    \"component\": \"git-repository\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Project is not a Git repository; task worktrees cannot run\"\n  },\n  {\n    \"component\": \"approved-electron-profile\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No approved Forge/Redux profile available\"\n  },\n  {\n    \"component\": \"original-ipc-source\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No original IPC snapshot supplied\"\n  },\n  {\n    \"component\": \"ipc-electron-integration\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Original contract characterization does not establish an Electron runtime/release acceptance\"\n  },\n  {\n    \"component\": \"windows-sandbox-verification\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Detected win32 10.0.26300; independent OS boundary and human-identity evidence missing\"\n  },\n  {\n    \"component\": \"v3-playwright-storybook\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No verified component interaction and screenshot-baseline evidence supplied\"\n  }\n]\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs wiki validate --level complete",
+      "result": {
+        "chunk_id": "cca80f",
+        "wall_time_seconds": 1.9754122,
+        "exit_code": 0,
+        "original_token_count": 37,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"ok\": true,\n  \"count\": 8,\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "command": "node qualification/electron/scripts/check-stage.mjs source",
+      "result": {
+        "chunk_id": "18ecb7",
+        "wall_time_seconds": 2.4702381,
+        "exit_code": 0,
+        "original_token_count": 148,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"file\": \"D:\\\\engineering\\\\2026\\\\11__November\\\\test-lopsta-devkit\\\\qualification\\\\electron\\\\artifacts\\\\commands\\\\source-2026-12-01T20-40-36-516Z.json\",\n  \"stage\": \"source\",\n  \"command\": [\n    \"node\",\n    \"scripts/source-check.mjs\"\n  ],\n  \"startedAt\": \"2026-12-01T20:40:36.516Z\",\n  \"finishedAt\": \"2026-12-01T20:40:37.680Z\",\n  \"exitCode\": 0,\n  \"stdout\": \"{\\n  \\\"ok\\\": true,\\n  \\\"apiAndSyntaxFiles\\\": 11,\\n  \\\"configSyntaxFiles\\\": 3,\\n  \\\"errors\\\": []\\n}\\n\",\n  \"stderr\": \"\",\n  \"error\": null\n}\n"
+      }
+    }
+  ],
+  "testSuite": {
+    "command": "npm test",
+    "exitCode": 0,
+    "passed": 16,
+    "failed": 0,
+    "execution": "outside sandbox; observed actual output"
+  },
+  "doctorActualExitCode": 2
+}

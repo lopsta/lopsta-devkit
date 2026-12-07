@@ -1,0 +1,36 @@
+{
+  "id": "electron-forge-redux-qualification",
+  "version": "0.1.0",
+  "status": "candidate",
+  "versions": {
+    "node": "24.22.1",
+    "@electron-forge/cli": "8.0.1",
+    "@electron-forge/plugin-vite": "8.0.1",
+    "@electron-forge/maker-zip": "8.0.1",
+    "@reduxjs/toolkit": "2.15.0",
+    "react-redux": "9.3.1",
+    "electron": "44.3.0",
+    "vite": "8.2.2",
+    "@vitejs/plugin-react": "6.1.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-router-dom": "7.18.3",
+    "@mui/material": "9.4.0",
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "playwright": "1.65.1",
+    "@lopsta/electron-ipc": "0.1.0"
+  },
+  "evidence": {
+    "testsPassed": true,
+    "scope": "Windows x64 candidate technical checks only",
+    "humanApproval": false,
+    "report": "evidence/electron-step3.json"
+  },
+  "source": "references/kantoor/provenance.json",
+  "unresolved": [
+    "Human release approval",
+    "Protected publication and consumer gate integration",
+    "Production OS/governance evidence"
+  ]
+}

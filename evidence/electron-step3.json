@@ -1,0 +1,219 @@
+{
+  "generatedAt": "2026-12-01T20:41:55.899Z",
+  "status": "candidate",
+  "technicalChecksPassed": true,
+  "humanApproval": false,
+  "platform": "win32",
+  "arch": "x64",
+  "node": "v24.22.1",
+  "installation": {
+    "command": "npm ci --include=optional --no-audit --no-fund --foreground-scripts --cache ../npm-cache",
+    "exitCode": 0,
+    "evidence": "evidence/electron-step3-install.log",
+    "note": "Electron binary installed separately using node node_modules/electron/install.js; prior interrupted install attempts are not passes"
+  },
+  "checks": {
+    "unit": {
+      "path": "qualification/electron/artifacts/commands/unit-2026-12-01T13-21-38-865Z.json",
+      "exitCode": 0,
+      "startedAt": "2026-12-01T13:21:38.865Z",
+      "finishedAt": "2026-12-01T13:21:53.666Z"
+    },
+    "package": {
+      "path": "qualification/electron/artifacts/commands/package-2026-12-01T13-21-51-783Z.json",
+      "exitCode": 0,
+      "startedAt": "2026-12-01T13:21:51.783Z",
+      "finishedAt": "2026-12-01T13:22:30.922Z"
+    },
+    "packaged": {
+      "path": "qualification/electron/artifacts/commands/packaged-2026-12-01T20-39-47-839Z.json",
+      "exitCode": 0,
+      "startedAt": "2026-12-01T20:39:47.839Z",
+      "finishedAt": "2026-12-01T20:40:07.972Z"
+    },
+    "built": {
+      "path": "qualification/electron/artifacts/commands/built-2026-12-01T20-39-36-174Z.json",
+      "exitCode": 0,
+      "startedAt": "2026-12-01T20:39:36.174Z",
+      "finishedAt": "2026-12-01T20:39:51.587Z"
+    },
+    "make": {
+      "path": "qualification/electron/artifacts/commands/make-2026-12-01T13-29-34-720Z.json",
+      "exitCode": 0,
+      "startedAt": "2026-12-01T13:29:34.720Z",
+      "finishedAt": "2026-12-01T13:30:55.383Z"
+    },
+    "source": {
+      "path": "qualification/electron/artifacts/commands/source-2026-12-01T20-40-36-516Z.json",
+      "exitCode": 0,
+      "startedAt": "2026-12-01T20:40:36.516Z",
+      "finishedAt": "2026-12-01T20:40:37.680Z"
+    },
+    "development": {
+      "path": "qualification/electron/artifacts/commands/development-2026-12-01T20-40-25-512Z.json",
+      "exitCode": 0,
+      "startedAt": "2026-12-01T20:40:25.512Z",
+      "finishedAt": "2026-12-01T20:40:49.731Z"
+    }
+  },
+  "sourceFiles": [
+    {
+      "path": "qualification/electron/.gitignore",
+      "sha256": "934b6649a4a35e80f8b237872048b82681eaa6a22005ac010095062de585bb66"
+    },
+    {
+      "path": "qualification/electron/.npmrc",
+      "sha256": "350cf0f4f75d51ea9e77aa8e2689247ec8a8c74199db6022b0f3bbe5a04942c8"
+    },
+    {
+      "path": "qualification/electron/index.html",
+      "sha256": "7203801775df41d6a5d32e1279d0f25debb1700032b33e7b8aed7bca1382650d"
+    },
+    {
+      "path": "qualification/electron/package-lock.json",
+      "sha256": "fb08698ac443caf5a8f38add085a3e5bbe5bf192021de9e96dab1ab0eaf600f0"
+    },
+    {
+      "path": "qualification/electron/package.json",
+      "sha256": "e1260e6c311c8edf4703216c29cea94c43e8c0ffb8e41105e6ef2684aae29fe2"
+    },
+    {
+      "path": "qualification/electron/README.md",
+      "sha256": "c3ad02f8a5de93a76b7c98c5a4a1b339def5c9b0aa8865953d079f66ba24dd01"
+    },
+    {
+      "path": "qualification/electron/scripts/check-stage.mjs",
+      "sha256": "860ebc2f4a8923fec95cb6b46b90326e7e405881262627750431e50ff25c4dc5"
+    },
+    {
+      "path": "qualification/electron/scripts/dev-test.mjs",
+      "sha256": "027205d034ae17ee0b12a1d5f017d749b7e03eec530846402b9a14a7c8e198eb"
+    },
+    {
+      "path": "qualification/electron/scripts/runtime-test.mjs",
+      "sha256": "9c8354faf5705528cb1a1b6d15dcc0560d61a77e28d318d63431ad6b786b846c"
+    },
+    {
+      "path": "qualification/electron/scripts/source-check.mjs",
+      "sha256": "0b7477ff427499744729851ea1ff8075f35f2c13556dcd52e7d4eff3c9bbfa22"
+    },
+    {
+      "path": "qualification/electron/src/endpoints.js",
+      "sha256": "bbd947393f02566104237507a25c95f3899e78caa188742bc266dc3939186d44"
+    },
+    {
+      "path": "qualification/electron/src/main.js",
+      "sha256": "38536bca7cc7218283f89d78d4c2bb847c3813dbda19312b9ed55bcef1811703"
+    },
+    {
+      "path": "qualification/electron/src/preload.js",
+      "sha256": "a7bd758bd41101f9dd7b5b8e2c091b854967eed19b861c63379bf9b51feeb124"
+    },
+    {
+      "path": "qualification/electron/src/renderer-url.js",
+      "sha256": "9dfa2a439eb8660a8b3b8f3686e397213d9c7a77651c388ce1eff838c04ad9bc"
+    },
+    {
+      "path": "qualification/electron/src/renderer.jsx",
+      "sha256": "41ca9b9f6f9ac54bc7b8d250efba8a542a4b276328f74598ff838810f9a0936c"
+    },
+    {
+      "path": "qualification/electron/tests/ipc.test.mjs",
+      "sha256": "519f6d5d28f9ba17e98285ca7bd05b4913a5f6d1bbd5c2554743122ed59f9d46"
+    },
+    {
+      "path": "qualification/electron/tests/renderer-url.test.mjs",
+      "sha256": "f7460b4b288bb555db575977fc0d1328f0ab32d0631d6b24fe93419a42949013"
+    },
+    {
+      "path": "qualification/electron/vendor/lopsta-electron-ipc-0.1.0.tgz",
+      "sha256": "a449a2887e83302956f3dedaa2677a5a671ca1b8ca7d3c8186c84c38c2062768"
+    },
+    {
+      "path": "qualification/electron/vite.main.config.mjs",
+      "sha256": "72fcae979bd0f0be0ea88dd61181e2290e48de03325c480faf226278b320a723"
+    },
+    {
+      "path": "qualification/electron/vite.preload.config.mjs",
+      "sha256": "3253545dcd80a1e75374076b02d4097d5b428957b5c4d314d1eeeaa97bb934a9"
+    },
+    {
+      "path": "qualification/electron/vite.renderer.config.mjs",
+      "sha256": "57c46df087dce939c923fb787885b8f42ee13dcf2bdd061713bf4df0c0d163c0"
+    }
+  ],
+  "doctor": {
+    "exitCode": 2,
+    "output": [
+      {
+        "component": "node",
+        "status": "AVAILABLE",
+        "detail": "exit=0 v24.22.1"
+      },
+      {
+        "component": "npm",
+        "status": "AVAILABLE",
+        "detail": "exit=0 11.19.1"
+      },
+      {
+        "component": "codex",
+        "status": "AVAILABLE",
+        "detail": "exit=0 Codex CLI"
+      },
+      {
+        "component": "qmd",
+        "status": "BLOCKED",
+        "detail": "spawnSync qmd ENOENT"
+      },
+      {
+        "component": "git",
+        "status": "AVAILABLE",
+        "detail": "exit=0 git version 2.51.0.windows.1"
+      },
+      {
+        "component": "git-repository",
+        "status": "BLOCKED",
+        "detail": "Project is not a Git repository; task worktrees cannot run"
+      },
+      {
+        "component": "approved-electron-profile",
+        "status": "BLOCKED",
+        "detail": "No approved Forge/Redux profile available"
+      },
+      {
+        "component": "original-ipc-source",
+        "status": "BLOCKED",
+        "detail": "No original IPC snapshot supplied"
+      },
+      {
+        "component": "ipc-electron-integration",
+        "status": "BLOCKED",
+        "detail": "Original contract characterization does not establish an Electron runtime/release acceptance"
+      },
+      {
+        "component": "windows-sandbox-verification",
+        "status": "BLOCKED",
+        "detail": "Detected win32 10.0.26300; independent OS boundary and human-identity evidence missing"
+      },
+      {
+        "component": "v3-playwright-storybook",
+        "status": "BLOCKED",
+        "detail": "No verified component interaction and screenshot-baseline evidence supplied"
+      }
+    ]
+  },
+  "review": "evidence/electron-step3-review.json",
+  "limitations": [
+    "No normative approval",
+    "No installer or signing",
+    "Windows x64 only",
+    "Doctor still uses historical hard-coded gates",
+    "Screenshots are visual smoke evidence; DOM assertions verify final state"
+  ],
+  "rootChecks": "evidence/electron-step3-root-checks.json",
+  "artifacts": "evidence/electron-step3-artifacts.json",
+  "profile": {
+    "path": "profiles/electron-react/profile.qualification.candidate.json",
+    "sha256": "2c81c7befa7060e9d3506e9adce93f30d36deb9fd6a35c0c9d1c8ee476f54ca4"
+  }
+}

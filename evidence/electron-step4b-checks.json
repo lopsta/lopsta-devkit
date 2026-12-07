@@ -1,0 +1,103 @@
+{
+  "scope": "User decision transcription and evidence-aware diagnosis candidate",
+  "normativePublication": false,
+  "initialChecks": [
+    {
+      "command": "npm test",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "bddb20",
+        "wall_time_seconds": 3.1298963,
+        "exit_code": 1,
+        "original_token_count": 1300,
+        "output": "npm notice run test-lopsta-devkit@0.1.0 test\nnpm notice run node --test tests/*.test.mjs\n✔ local CLI resolves known IDs and public APIs without the sibling CLI (619.981ms)\n✔ local CLI rejects other repositories and unsupported publication commands (254.8857ms)\n✔ candidate preview does not write; invalid validation levels cannot pass (252.5857ms)\n✔ vendored validators and Kantoor snapshot match their captured byte hashes (177.2596ms)\n✖ CLI refuses a junction-backed wiki before index generation (159.8694ms)\n✔ interrupted downloads resume only missing ranges and publish after hash verification (171.0805ms)\n✔ corrupt checkpointed ranges are downloaded again (95.0348ms)\n✔ preallocated legacy partial files are not mistaken for completed models (56.5911ms)\n✔ wrong Content-Range is rejected even when response length matches (19.3249ms)\n✔ transient HTTP errors are retried (47.9578ms)\n✔ incorrect final SHA-256 never publishes a model and resets checkpoints (49.9294ms)\n✔ fully downloaded partial files are published without downloading again (9.7856ms)\n✔ corrupt published models are preserved separately and repaired (55.4241ms)\n✔ doctor recognizes retained real evidence but never promotes chat consent to publication (281.7861ms)\n✔ missing or forged manifests cannot turn runtime evidence green (13.2196ms)\n✔ counts tasks without changing the input (3.9172ms)\n✔ empty list is valid (0.246ms)\n✔ invalid inputs fail explicitly (0.9297ms)\nℹ tests 18\nℹ suites 0\nℹ pass 17\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1600.5953\n\n✖ failing tests:\n\ntest at tests\\devkit-cli.test.mjs:61:1\n✖ CLI refuses a junction-backed wiki before index generation (159.8694ms)\n  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /SYMLINK_FORBIDDEN/. Input:\n  \n  'node:internal/modules/esm/resolve:272\\r\\n' +\n    '    throw new ERR_MODULE_NOT_FOUND(\\r\\n' +\n    '          ^\\r\\n' +\n    '\\r\\n' +\n    \"Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'C:\\\\Users\\\\nils\\\\AppData\\\\Local\\\\Temp\\\\devkit-boundary-e0oZwI\\\\src\\\\qualification-doctor.mjs' imported from C:\\\\Users\\\\nils\\\\AppData\\\\Local\\\\Temp\\\\devkit-boundary-e0oZwI\\\\bin\\\\devkit.mjs\\r\\n\" +\n    '    at finalizeResolution (node:internal/modules/esm/resolve:272:11)\\r\\n' +\n    '    at moduleResolve (node:internal/modules/esm/resolve:879:10)\\r\\n' +\n    '    at defaultResolve (node:internal/modules/esm/resolve:1006:11)\\r\\n' +\n    '    at #cachedDefaultResolve (node:internal/modules/esm/loader:705:20)\\r\\n' +\n    '    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)\\r\\n' +\n    '    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)\\r\\n' +\n    '    at #resolve (node:internal/modules/esm/loader:687:17)\\r\\n' +\n    '    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)\\r\\n' +\n    '    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33)\\r\\n' +\n    '    at ModuleJob.link (node:internal/modules/esm/module_job:381:17) {\\r\\n' +\n    \"  code: 'ERR_MODULE_NOT_FOUND',\\r\\n\" +\n    \"  url: 'file:///C:/Users/nils/AppData/Local/Temp/devkit-boundary-e0oZwI/src/qualification-doctor.mjs'\\r\\n\" +\n    '}\\r\\n' +\n    '\\r\\n' +\n    'Node.js v24.22.1\\r\\n'\n  \n      at TestContext.<anonymous> (file:///D:/engineering/2026/11__November/test-lopsta-devkit/tests/devkit-cli.test.mjs:76:10)\n      at Test.runInAsyncScope (node:async_hooks:227:14)\n      at Test.run (node:internal/test_runner/test:1402:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)\n      at Test.postRun (node:internal/test_runner/test:1542:19)\n      at Test.run (node:internal/test_runner/test:1467:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: \"node:internal/modules/esm/resolve:272\\r\\n    throw new ERR_MODULE_NOT_FOUND(\\r\\n          ^\\r\\n\\r\\nError [ERR_MODULE_NOT_FOUND]: Cannot find module 'C:\\\\Users\\\\nils\\\\AppData\\\\Local\\\\Temp\\\\devkit-boundary-e0oZwI\\\\src\\\\qualification-doctor.mjs' imported from C:\\\\Users\\\\nils\\\\AppData\\\\Local\\\\Temp\\\\devkit-boundary-e0oZwI\\\\bin\\\\devkit.mjs\\r\\n    at finalizeResolution (node:internal/modules/esm/resolve:272:11)\\r\\n    at moduleResolve (node:internal/modules/esm/resolve:879:10)\\r\\n    at defaultResolve (node:internal/modules/esm/resolve:1006:11)\\r\\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:705:20)\\r\\n    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)\\r\\n    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)\\r\\n    at #resolve (node:internal/modules/esm/loader:687:17)\\r\\n    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)\\r\\n    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33)\\r\\n    at ModuleJob.link (node:internal/modules/esm/module_job:381:17) {\\r\\n  code: 'ERR_MODULE_NOT_FOUND',\\r\\n  url: 'file:///C:/Users/nils/AppData/Local/Temp/devkit-boundary-e0oZwI/src/qualification-doctor.mjs'\\r\\n}\\r\\n\\r\\nNode.js v24.22.1\\r\\n\",\n    expected: /SYMLINK_FORBIDDEN/,\n    operator: 'match',\n    diff: 'simple'\n  }\n"
+      }
+    },
+    {
+      "command": "npm run lint:syntax",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "99d5c1",
+        "wall_time_seconds": 8.9166732,
+        "exit_code": 0,
+        "original_token_count": 61,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\nnpm notice run test-lopsta-devkit@0.1.0 lint:syntax\nnpm notice run node scripts/check-js.mjs\n{\n  \"ok\": true,\n  \"checked\": 28,\n  \"failures\": []\n}\n"
+      }
+    },
+    {
+      "command": "npm run index:check",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "f4b5d8",
+        "wall_time_seconds": 7.0912804,
+        "exit_code": 0,
+        "original_token_count": 61,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\nnpm notice run test-lopsta-devkit@0.1.0 index:check\nnpm notice run node scripts/devkit.mjs wiki index --check\n{\n  \"ok\": true,\n  \"changed\": []\n}\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs docs validate",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "758baf",
+        "wall_time_seconds": 1.783204,
+        "exit_code": 0,
+        "original_token_count": 77,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"ok\": true,\n  \"checks\": [\n    {\n      \"name\": \"wiki-content\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"name\": \"jsdoc-ast\",\n      \"ok\": true,\n      \"details\": []\n    }\n  ],\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs docs api",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "0b800e",
+        "wall_time_seconds": 1.7303527,
+        "exit_code": 0,
+        "original_token_count": 33,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"files\": 2,\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs wiki validate --level complete",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "cdb142",
+        "wall_time_seconds": 1.4178907,
+        "exit_code": 0,
+        "original_token_count": 37,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"ok\": true,\n  \"count\": 8,\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "command": "node --input-type=module -e \"import {spawnSync} from 'node:child_process'; const r=spawnSync(process.execPath,['bin/devkit.mjs','doctor'],{encoding:'utf8'}); console.log(JSON.stringify({exitCode:r.status,stdout:r.stdout,stderr:r.stderr}));\"",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "a7deb3",
+        "wall_time_seconds": 3.185186,
+        "exit_code": 0,
+        "original_token_count": 582,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\"exitCode\":2,\"stdout\":\"[\\n  {\\n    \\\"component\\\": \\\"node\\\",\\n    \\\"status\\\": \\\"AVAILABLE\\\",\\n    \\\"detail\\\": \\\"exit=0 v24.22.1\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"npm\\\",\\n    \\\"status\\\": \\\"AVAILABLE\\\",\\n    \\\"detail\\\": \\\"exit=0 11.19.1\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"codex\\\",\\n    \\\"status\\\": \\\"AVAILABLE\\\",\\n    \\\"detail\\\": \\\"exit=0 Codex CLI\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"qmd\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"spawnSync qmd ENOENT\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"git\\\",\\n    \\\"status\\\": \\\"AVAILABLE\\\",\\n    \\\"detail\\\": \\\"exit=0 git version 2.51.0.windows.1\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"git-repository\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"Project is not a Git repository; task worktrees cannot run\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"windows-sandbox-verification\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"Detected win32 10.0.26300; independent OS boundary and human-identity evidence missing\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"v3-playwright-storybook\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"No verified component interaction and screenshot-baseline evidence supplied\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"electron-review-integrity\\\",\\n    \\\"status\\\": \\\"VERIFIED\\\",\\n    \\\"detail\\\": \\\"42 files match reviewed manifest 86f5e13da4000a3ad0166e583665ce1cc7b568e44a396a9a2c7abffea2208011\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"original-ipc-source\\\",\\n    \\\"status\\\": \\\"VERIFIED\\\",\\n    \\\"detail\\\": \\\"Original IPC archive and captured provenance bound to reviewed bytes; no publication implied\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"ipc-electron-integration\\\",\\n    \\\"status\\\": \\\"VERIFIED\\\",\\n    \\\"detail\\\": \\\"Recorded Windows x64 built, packaged and development tests verified by hash; not rerun by doctor\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"user-release-decision\\\",\\n    \\\"status\\\": \\\"RECORDED\\\",\\n    \\\"detail\\\": \\\"User granted approval in chat; local transcription only, not an authenticated publication receipt\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"approved-electron-profile\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"Technical candidate and chat decision do not supply a protected publisher receipt; no approved resource is published\\\"\\n  }\\n]\\n\",\"stderr\":\"\"}\n"
+      }
+    }
+  ],
+  "correction": {
+    "problem": "Static doctor import prevented minimal copied CLI boundary fixture from loading",
+    "fix": "Dynamic import after workspace path validation, only for doctor commands"
+  },
+  "finalRootTest": {
+    "command": "npm test",
+    "environment": "outside sandbox for HTTP and junction fixtures",
+    "exitCode": 0,
+    "tests": 18,
+    "passed": 18,
+    "failed": 0
+  },
+  "doctor": {
+    "exitCode": 2,
+    "integrity": "VERIFIED",
+    "ipcSource": "VERIFIED",
+    "historicalRuntime": "VERIFIED",
+    "userDecision": "RECORDED",
+    "publication": "BLOCKED"
+  }
+}

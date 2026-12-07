@@ -1,0 +1,83 @@
+{
+  "importedAt": "2026-11-18T21:15:27.7837932Z",
+  "sourceRoot": "D:\\engineering\\2026\\11__November\\lopsta-devkit-v0.2",
+  "targetRoot": "D:\\engineering\\2026\\11__November\\test-lopsta-devkit",
+  "purpose": "Unmodified reference snapshots; no resource or technology approval",
+  "files": [
+    {
+      "source": "docs/references/architecture-v0.14.md",
+      "target": "docs/references/architecture-v0.14.md",
+      "sha256": "869852bf347ec1c2695bd936b7d9e8d9e994c15c58399cb04459c992fabe7c45"
+    },
+    {
+      "source": "docs/references/mvp01-spec-v0.4.md",
+      "target": "docs/references/mvp01-spec-v0.4.md",
+      "sha256": "33a85cf932f6a61184ee6697a3362da958f76bbb2a56ce40708fe37eab1693fa"
+    },
+    {
+      "source": "docs/references/previous-gap-analysis.md",
+      "target": "docs/references/previous-gap-analysis.md",
+      "sha256": "48cbda6d06a9b24c64f2b05202c73aa94b697aff46fab00ed4ef3a31bb4afe2a"
+    },
+    {
+      "source": "docs/VALIDATION.md",
+      "target": "docs/VALIDATION.md",
+      "sha256": "033583fcec5a375d1f0c57b82e29ef86513d8b75cc609a62692d92bc5f117468"
+    },
+    {
+      "source": "docs/REMEDIATION-v0.2.md",
+      "target": "docs/REMEDIATION-v0.2.md",
+      "sha256": "257f4ca7ebf82364308ea55304a707b4ae73bb02f8c38150edf55b887c4471a8"
+    },
+    {
+      "source": "docs/COMPLIANCE.md",
+      "target": "docs/COMPLIANCE.md",
+      "sha256": "291ee6f5e9cd3034487fca289ce9d88085573bc1a36a2769ee5a7a997c5ad065"
+    },
+    {
+      "source": "profiles/electron-react/profile.candidate.json",
+      "target": "profiles/electron-react/profile.candidate.json",
+      "sha256": "b58776a9efc9bb6755ae3f859498e2855710cfbb1e9ba32ebd32a5d2314c12b8"
+    },
+    {
+      "source": "profiles/electron-react/README.md",
+      "target": "profiles/electron-react/README.md",
+      "sha256": "4ca340c3e3d93a5741243f8fce1ed56b8c2a5725f70d8d59cd2078be5c6a7263"
+    },
+    {
+      "source": ".agents/skills/wiki-navigate/SKILL.md",
+      "target": ".agents/skills/wiki-navigate/SKILL.md",
+      "sha256": "2d2893697c41edc16ca38fbce658a2dcf8072133dea1ec691ecfec7c21e7a498"
+    },
+    {
+      "source": ".agents/skills/wiki-author/SKILL.md",
+      "target": ".agents/skills/wiki-author/SKILL.md",
+      "sha256": "553e44568e306de933fcab83fb95767072095efaf8a5df93076283aaeb90e327"
+    },
+    {
+      "source": ".agents/skills/wiki-maintain/SKILL.md",
+      "target": ".agents/skills/wiki-maintain/SKILL.md",
+      "sha256": "bbf40eb1566bcc8de55e92bfdaac7de4046bbc26625b75a2fd6399459065e069"
+    },
+    {
+      "source": ".agents/skills/project-documentation/SKILL.md",
+      "target": ".agents/skills/project-documentation/SKILL.md",
+      "sha256": "0c17b07671fa3d41a388fb55116ab6469657584b127e1a52452061a8ecf815c1"
+    },
+    {
+      "source": ".agents/skills/reference-first/SKILL.md",
+      "target": ".agents/skills/reference-first/SKILL.md",
+      "sha256": "9104cdf793ab24ed94ff4ff47bab9577b232ab40ea8ca8962bf3448f66e33de1"
+    },
+    {
+      "source": ".agents/skills/task-review/SKILL.md",
+      "target": ".agents/skills/task-review/SKILL.md",
+      "sha256": "a0e84f1b1085468cbb939589eb751b728e03263ec2f14f47149e3a98c3c45c65"
+    },
+    {
+      "source": "HowTo.md",
+      "target": "docs/references/devkit-HowTo.md",
+      "sha256": "3124b204b6610eb846a728a7af1fa4bdd688f36bcd91958e615c8bab8098ee3d"
+    }
+  ]
+}

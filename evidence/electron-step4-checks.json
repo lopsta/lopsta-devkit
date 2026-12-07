@@ -1,0 +1,82 @@
+{
+  "checkOrder": ["npm test", "npm run lint:syntax", "npm run index:check", "node bin/devkit.mjs docs validate", "node bin/devkit.mjs doctor", "node bin/devkit.mjs docs api", "node qualification/release/prepare.mjs verify <retained-sha256>"],
+  "qualificationTests": {"command": "node --test qualification/release/inventory.test.mjs", "exitCode": 0, "passed": 2, "failed": 0, "environment": "outside sandbox; temporary junction fixture", "priorAttempt": "Sandbox EPERM on junction creation; 1 passed, 1 failed"},
+  "qualificationJSDoc": {"checker": "unchanged inspectJavaScript from vendor/devkit-0.2.0/src/docs/api.mjs", "files": ["inventory.mjs", "prepare.mjs", "inventory.test.mjs"], "errors": []},
+  "doctorConfirmed": {"method": "direct Node spawnSync, no PowerShell exit translation", "exitCode": 2, "status": "BLOCKED"},
+  "afterDocumentationEdits": {"wikiComplete": {"ok": true, "count": 8}, "indexCheck": {"ok": true, "changed": []}, "docsValidate": {"ok": true, "errors": []}},
+  "status": "candidate",
+  "humanApproval": false,
+  "manifestSha256": "86f5e13da4000a3ad0166e583665ce1cc7b568e44a396a9a2c7abffea2208011",
+  "checks": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "c0e876",
+        "wall_time_seconds": 3.3969449,
+        "exit_code": 0,
+        "original_token_count": 354,
+        "output": "npm notice run test-lopsta-devkit@0.1.0 test\nnpm notice run node --test tests/*.test.mjs\n✔ local CLI resolves known IDs and public APIs without the sibling CLI (676.0335ms)\n✔ local CLI rejects other repositories and unsupported publication commands (234.6381ms)\n✔ candidate preview does not write; invalid validation levels cannot pass (234.1155ms)\n✔ vendored validators and Kantoor snapshot match their captured byte hashes (169.0932ms)\n✔ CLI refuses a junction-backed wiki before index generation (137.7557ms)\n✔ interrupted downloads resume only missing ranges and publish after hash verification (177.6382ms)\n✔ corrupt checkpointed ranges are downloaded again (89.2801ms)\n✔ preallocated legacy partial files are not mistaken for completed models (78.3436ms)\n✔ wrong Content-Range is rejected even when response length matches (23.9139ms)\n✔ transient HTTP errors are retried (65.5148ms)\n✔ incorrect final SHA-256 never publishes a model and resets checkpoints (72.8874ms)\n✔ fully downloaded partial files are published without downloading again (14.1883ms)\n✔ corrupt published models are preserved separately and repaired (64.1457ms)\n✔ counts tasks without changing the input (2.1038ms)\n✔ empty list is valid (0.2472ms)\n✔ invalid inputs fail explicitly (0.8284ms)\nℹ tests 16\nℹ suites 0\nℹ pass 16\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1610.6808\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "c23ad6",
+        "wall_time_seconds": 8.960609999999999,
+        "exit_code": 0,
+        "original_token_count": 61,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\nnpm notice run test-lopsta-devkit@0.1.0 lint:syntax\nnpm notice run node scripts/check-js.mjs\n{\n  \"ok\": true,\n  \"checked\": 26,\n  \"failures\": []\n}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "903765",
+        "wall_time_seconds": 7.2190008,
+        "exit_code": 0,
+        "original_token_count": 61,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\nnpm notice run test-lopsta-devkit@0.1.0 index:check\nnpm notice run node scripts/devkit.mjs wiki index --check\n{\n  \"ok\": true,\n  \"changed\": []\n}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "56ae3a",
+        "wall_time_seconds": 1.9737084,
+        "exit_code": 0,
+        "original_token_count": 77,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"ok\": true,\n  \"checks\": [\n    {\n      \"name\": \"wiki-content\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"name\": \"jsdoc-ast\",\n      \"ok\": true,\n      \"details\": []\n    }\n  ],\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "81dab6",
+        "wall_time_seconds": 0,
+        "exit_code": 1,
+        "original_token_count": 385,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n[\n  {\n    \"component\": \"node\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 v24.22.1\"\n  },\n  {\n    \"component\": \"npm\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 11.19.1\"\n  },\n  {\n    \"component\": \"codex\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 Codex CLI\"\n  },\n  {\n    \"component\": \"qmd\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"spawnSync qmd ENOENT\"\n  },\n  {\n    \"component\": \"git\",\n    \"status\": \"AVAILABLE\",\n    \"detail\": \"exit=0 git version 2.51.0.windows.1\"\n  },\n  {\n    \"component\": \"git-repository\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Project is not a Git repository; task worktrees cannot run\"\n  },\n  {\n    \"component\": \"approved-electron-profile\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No approved Forge/Redux profile available\"\n  },\n  {\n    \"component\": \"original-ipc-source\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No original IPC snapshot supplied\"\n  },\n  {\n    \"component\": \"ipc-electron-integration\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Original contract characterization does not establish an Electron runtime/release acceptance\"\n  },\n  {\n    \"component\": \"windows-sandbox-verification\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"Detected win32 10.0.26300; independent OS boundary and human-identity evidence missing\"\n  },\n  {\n    \"component\": \"v3-playwright-storybook\",\n    \"status\": \"BLOCKED\",\n    \"detail\": \"No verified component interaction and screenshot-baseline evidence supplied\"\n  }\n]\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "439bad",
+        "wall_time_seconds": 1.8099224,
+        "exit_code": 0,
+        "original_token_count": 33,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"files\": 1,\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "b5d7e7",
+        "wall_time_seconds": 1.6197508,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"status\": \"INTEGRITY_VERIFIED\",\n  \"files\": 42,\n  \"humanApproval\": false\n}\n"
+      }
+    }
+  ]
+}

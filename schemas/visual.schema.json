@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LOPSTA visual resource",
+  "allOf": [
+    {
+      "$ref": "resource.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "visual"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "visualLevel"
+      ]
+    }
+  ]
+}

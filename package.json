@@ -1,0 +1,30 @@
+{
+  "name": "test-lopsta-devkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs",
+    "demo": "node scripts/report.mjs",
+    "wiki:validate": "node scripts/devkit.mjs wiki validate --level complete",
+    "wiki:index": "node scripts/devkit.mjs wiki index",
+    "index:check": "node scripts/devkit.mjs wiki index --check",
+    "docs:validate": "node scripts/devkit.mjs docs validate",
+    "qmd": "node scripts/qmd.mjs",
+    "qmd:update": "node scripts/qmd.mjs update",
+    "qmd:embed": "node scripts/qmd.mjs embed",
+    "qmd:status": "node scripts/qmd.mjs status",
+    "qmd:test": "node scripts/qmd-check.mjs",
+    "qmd:models": "node scripts/qmd-models.mjs",
+    "lint:syntax": "node scripts/check-js.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "@node-llama-cpp/win-x64": "3.20.0",
+    "@tobilu/qmd": "2.8.3",
+    "sqlite-vec-windows-x64": "0.1.9"
+  }
+}

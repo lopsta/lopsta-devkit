@@ -1,0 +1,217 @@
+{
+  "format": "electron-review-inventory-v1",
+  "status": "candidate",
+  "humanApproval": false,
+  "files": [
+    {
+      "path": "docs/references/architecture-v0.14.md",
+      "bytes": 69119,
+      "sha256": "869852bf347ec1c2695bd936b7d9e8d9e994c15c58399cb04459c992fabe7c45"
+    },
+    {
+      "path": "docs/references/mvp01-spec-v0.4.md",
+      "bytes": 20889,
+      "sha256": "33a85cf932f6a61184ee6697a3362da958f76bbb2a56ce40708fe37eab1693fa"
+    },
+    {
+      "path": "evidence/electron-step3-artifacts.json",
+      "bytes": 577,
+      "sha256": "8501d3d6235aa811156074ef52c7c27505c4bef370c432a83571559c5235f754"
+    },
+    {
+      "path": "evidence/electron-step3-install.log",
+      "bytes": 101220,
+      "sha256": "95e67d1f8376219dd30d2f0b8f02b0c5e62d06ccc300d3afc7c71904f5099295"
+    },
+    {
+      "path": "evidence/electron-step3-review.json",
+      "bytes": 1658,
+      "sha256": "329556b771b1d8c5b7a934509b85928c6ad53be5bf7cf52a461fa739ba120e6d"
+    },
+    {
+      "path": "evidence/electron-step3-root-checks.json",
+      "bytes": 5176,
+      "sha256": "135a247055f7e3f71b3c32b4e4586f4954c6ca08665019c0db4d5c11a5c24af8"
+    },
+    {
+      "path": "evidence/electron-step3.json",
+      "bytes": 7787,
+      "sha256": "af514245b80487241ee81f60006e69c9bf23107bff26e1c7bdc1f5fef6fb6654"
+    },
+    {
+      "path": "profiles/electron-react/profile.qualification.candidate.json",
+      "bytes": 1034,
+      "sha256": "2c81c7befa7060e9d3506e9adce93f30d36deb9fd6a35c0c9d1c8ee476f54ca4"
+    },
+    {
+      "path": "qualification/electron/.gitignore",
+      "bytes": 37,
+      "sha256": "934b6649a4a35e80f8b237872048b82681eaa6a22005ac010095062de585bb66"
+    },
+    {
+      "path": "qualification/electron/.npmrc",
+      "bytes": 17,
+      "sha256": "350cf0f4f75d51ea9e77aa8e2689247ec8a8c74199db6022b0f3bbe5a04942c8"
+    },
+    {
+      "path": "qualification/electron/README.md",
+      "bytes": 4386,
+      "sha256": "c3ad02f8a5de93a76b7c98c5a4a1b339def5c9b0aa8865953d079f66ba24dd01"
+    },
+    {
+      "path": "qualification/electron/artifacts/commands/built-2026-12-01T20-39-36-174Z.json",
+      "bytes": 855,
+      "sha256": "e2cb483af277c551eccfce0ba87368ca9eb81f4c0ce7faefbf61b7b37fcf6036"
+    },
+    {
+      "path": "qualification/electron/artifacts/commands/development-2026-12-01T20-40-25-512Z.json",
+      "bytes": 1813,
+      "sha256": "4cd4e12d9607175ca9e6dda6036206d2ac2612a3093e081db9517d961d24a4e1"
+    },
+    {
+      "path": "qualification/electron/artifacts/commands/make-2026-12-01T13-29-34-720Z.json",
+      "bytes": 2281,
+      "sha256": "2728d604c54dc6a387afdf507fd088e49c63cd5bf3501b981689f5138cf588ac"
+    },
+    {
+      "path": "qualification/electron/artifacts/commands/package-2026-12-01T13-21-51-783Z.json",
+      "bytes": 1512,
+      "sha256": "afcfbe01c0b4f8d2eb462096237503d90693eb9f68a3a9eb737ca3685e90b68d"
+    },
+    {
+      "path": "qualification/electron/artifacts/commands/packaged-2026-12-01T20-39-47-839Z.json",
+      "bytes": 879,
+      "sha256": "bb2ed414c77beff9c515bdf9d722e64cacced3c9f25b7420e192e7cd38ae3e91"
+    },
+    {
+      "path": "qualification/electron/artifacts/commands/source-2026-12-01T20-40-36-516Z.json",
+      "bytes": 340,
+      "sha256": "c5e7cf719362571e76ebb240475e2c7a1c6252ad7b9dc94ab1a5dcb2ae58af9d"
+    },
+    {
+      "path": "qualification/electron/artifacts/commands/unit-2026-12-01T13-21-38-865Z.json",
+      "bytes": 619,
+      "sha256": "4847625f19c2e83a2d9e5162105d84644bd942769c683f01b784a8656c0f23d3"
+    },
+    {
+      "path": "qualification/electron/index.html",
+      "bytes": 469,
+      "sha256": "7203801775df41d6a5d32e1279d0f25debb1700032b33e7b8aed7bca1382650d"
+    },
+    {
+      "path": "qualification/electron/out/make/zip/win32/x64/Lopsta Electron Qualification-win32-x64-0.1.0.zip",
+      "bytes": 158203223,
+      "sha256": "0a6e9fa7633398649eabb832bee9d8ca6cdc8b35ca348a13d0d994e13545ebef"
+    },
+    {
+      "path": "qualification/electron/package-lock.json",
+      "bytes": 142712,
+      "sha256": "fb08698ac443caf5a8f38add085a3e5bbe5bf192021de9e96dab1ab0eaf600f0"
+    },
+    {
+      "path": "qualification/electron/package.json",
+      "bytes": 2060,
+      "sha256": "e1260e6c311c8edf4703216c29cea94c43e8c0ffb8e41105e6ef2684aae29fe2"
+    },
+    {
+      "path": "qualification/electron/scripts/check-stage.mjs",
+      "bytes": 1499,
+      "sha256": "860ebc2f4a8923fec95cb6b46b90326e7e405881262627750431e50ff25c4dc5"
+    },
+    {
+      "path": "qualification/electron/scripts/dev-test.mjs",
+      "bytes": 3029,
+      "sha256": "027205d034ae17ee0b12a1d5f017d749b7e03eec530846402b9a14a7c8e198eb"
+    },
+    {
+      "path": "qualification/electron/scripts/runtime-test.mjs",
+      "bytes": 4911,
+      "sha256": "9c8354faf5705528cb1a1b6d15dcc0560d61a77e28d318d63431ad6b786b846c"
+    },
+    {
+      "path": "qualification/electron/scripts/source-check.mjs",
+      "bytes": 1465,
+      "sha256": "0b7477ff427499744729851ea1ff8075f35f2c13556dcd52e7d4eff3c9bbfa22"
+    },
+    {
+      "path": "qualification/electron/src/endpoints.js",
+      "bytes": 1130,
+      "sha256": "bbd947393f02566104237507a25c95f3899e78caa188742bc266dc3939186d44"
+    },
+    {
+      "path": "qualification/electron/src/main.js",
+      "bytes": 2311,
+      "sha256": "38536bca7cc7218283f89d78d4c2bb847c3813dbda19312b9ed55bcef1811703"
+    },
+    {
+      "path": "qualification/electron/src/preload.js",
+      "bytes": 218,
+      "sha256": "a7bd758bd41101f9dd7b5b8e2c091b854967eed19b861c63379bf9b51feeb124"
+    },
+    {
+      "path": "qualification/electron/src/renderer-url.js",
+      "bytes": 701,
+      "sha256": "9dfa2a439eb8660a8b3b8f3686e397213d9c7a77651c388ce1eff838c04ad9bc"
+    },
+    {
+      "path": "qualification/electron/src/renderer.jsx",
+      "bytes": 2115,
+      "sha256": "41ca9b9f6f9ac54bc7b8d250efba8a542a4b276328f74598ff838810f9a0936c"
+    },
+    {
+      "path": "qualification/electron/tests/ipc.test.mjs",
+      "bytes": 2015,
+      "sha256": "519f6d5d28f9ba17e98285ca7bd05b4913a5f6d1bbd5c2554743122ed59f9d46"
+    },
+    {
+      "path": "qualification/electron/tests/renderer-url.test.mjs",
+      "bytes": 707,
+      "sha256": "f7460b4b288bb555db575977fc0d1328f0ab32d0631d6b24fe93419a42949013"
+    },
+    {
+      "path": "qualification/electron/vendor/lopsta-electron-ipc-0.1.0.tgz",
+      "bytes": 22487,
+      "sha256": "a449a2887e83302956f3dedaa2677a5a671ca1b8ca7d3c8186c84c38c2062768"
+    },
+    {
+      "path": "qualification/electron/vite.main.config.mjs",
+      "bytes": 161,
+      "sha256": "72fcae979bd0f0be0ea88dd61181e2290e48de03325c480faf226278b320a723"
+    },
+    {
+      "path": "qualification/electron/vite.preload.config.mjs",
+      "bytes": 184,
+      "sha256": "3253545dcd80a1e75374076b02d4097d5b428957b5c4d314d1eeeaa97bb934a9"
+    },
+    {
+      "path": "qualification/electron/vite.renderer.config.mjs",
+      "bytes": 387,
+      "sha256": "57c46df087dce939c923fb787885b8f42ee13dcf2bdd061713bf4df0c0d163c0"
+    },
+    {
+      "path": "qualification/release/README.md",
+      "bytes": 4277,
+      "sha256": "d508c2cedb668446ca73000ce73ae3b9ab9ff55772f85fb596525dbf951ab30d"
+    },
+    {
+      "path": "qualification/release/inventory.mjs",
+      "bytes": 3350,
+      "sha256": "0f4aa87ae78ff6ab946d76cbc871fcd4bdd623a8d78eeea476a97e682888c391"
+    },
+    {
+      "path": "qualification/release/inventory.test.mjs",
+      "bytes": 2428,
+      "sha256": "f02325b8237147a1618ebeaa3ca2d0381392e06afad96497fe23472fa7f0a253"
+    },
+    {
+      "path": "qualification/release/prepare.mjs",
+      "bytes": 3823,
+      "sha256": "599e03d32e91edf32f5825178b592aec1446b0ebab9724d75ec6c7837e86e168"
+    },
+    {
+      "path": "references/kantoor/provenance.json",
+      "bytes": 5279,
+      "sha256": "2cbea53dea9d6a438f1870a4fb42a8a8a2580588317dbf1d380d7c1fe7830c9c"
+    }
+  ]
+}

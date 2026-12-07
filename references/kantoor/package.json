@@ -1,0 +1,108 @@
+{
+  "name": "lopsta-kantoor",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Greenfield-Arbeitsversion für Akten, Kanzlei und Zeiterfassung",
+  "author": "",
+  "type": "module",
+  "main": "src/main/desktop.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "npm run build && node scripts/start.js",
+    "start": "node scripts/start.js",
+    "build": "node scripts/build.js",
+    "test": "node --test tests/integration/*.test.js packages/*/test/*.test.js",
+    "test:watch": "node --test --watch tests/integration/*.test.js packages/*/test/*.test.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:security": "node --test tests/integration/security.test.js",
+    "test:e2e": "node scripts/e2e.js",
+    "package": "npm run build && electron-builder --dir --win --x64",
+    "make:win": "npm run build && electron-builder --win nsis --x64 && npm run sbom",
+    "make": "npm run make:win",
+    "sbom": "node ./scripts/generate-sbom.js",
+    "test:package-smoke": "node scripts/e2e.js --packaged",
+    "test:migration": "node --test tests/integration/persistence.test.js",
+    "cosmos:quick": "lopsta-cosmos verify --quick --root .",
+    "cosmos:full": "lopsta-cosmos verify --full --root .",
+    "cosmos:release": "lopsta-cosmos verify --release --root .",
+    "cosmos:config": "lopsta-cosmos validate-config --root .",
+    "mcp": "node src/mcp/stdio.js"
+  },
+  "dependencies": {
+    "@lopsta/docx-template": "0.1.0",
+    "@lopsta/electron-ipc": "file:vendor/lopsta-electron-ipc-0.1.0.tgz",
+    "@lopsta/lopsta-guid": "file:vendor/lopsta-lopsta-guid-0.1.0.tgz",
+    "@lopsta/mcp": "0.2.0",
+    "@lopsta/print": "0.1.0",
+    "@lopsta/settings": "file:vendor/lopsta-settings-0.1.0.tgz",
+    "@lopsta/timesheet": "file:vendor/lopsta-timesheet-0.2.0.tgz",
+    "ajv": "8.20.0",
+    "decimal.js": "10.6.0",
+    "docx": "9.15.1"
+  },
+  "devDependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@iconify-icons/line-md": "2.0.0",
+    "@iconify/react": "6.0.2",
+    "@lopsta/cosmos": "file:.cosmos/vendor/lopsta-cosmos-4.0.1.tgz",
+    "@mui/material": "9.4.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "electron": "44.3.0",
+    "electron-builder": "26.15.3",
+    "esbuild": "0.28.2",
+    "eslint": "10.9.1",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.6",
+    "globals": "17.12.0",
+    "playwright": "1.55.0",
+    "prettier": "3.9.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-router-dom": "7.18.3",
+    "vite": "8.2.2"
+  },
+  "build": {
+    "appId": "de.lopsta.kantoor.greenfield",
+    "productName": "lopsta-kantoor",
+    "asar": true,
+    "extraResources": [
+      {
+        "from": "resources",
+        "to": "resources"
+      }
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "src/main/**/*",
+      "src/shared/**/*",
+      "src/mcp/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "artifactName": "${productName}-${version}-${arch}.${ext}"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

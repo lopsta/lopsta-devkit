@@ -1,0 +1,16 @@
+{
+  "zip": "qualification/electron/out/make/zip/win32/x64/Lopsta Electron Qualification-win32-x64-0.1.0.zip",
+  "sha256": "0a6e9fa7633398649eabb832bee9d8ca6cdc8b35ca348a13d0d994e13545ebef",
+  "entries": [
+    {
+      "path": "Lopsta Electron Qualification.exe",
+      "sha256": "ae1a4d994b149311686d8dcb1a46cdebcb91549c876ab7f0af402348e67fe873",
+      "matchesTestedPackage": true
+    },
+    {
+      "path": "resources/app.asar",
+      "sha256": "d0eebb3b950118e4fc20c29d44d72599040c3f1f40bf706b32623e4e0cdf8ef6",
+      "matchesTestedPackage": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "collection": "testwiki",
+  "cases": [
+    {
+      "id": "lexical-code",
+      "mode": "search",
+      "query": "TASK_INVALID",
+      "expected": "code/code-tasks-001.md"
+    },
+    {
+      "id": "semantic-code",
+      "mode": "vsearch",
+      "query": "Count completed entries without mutating input",
+      "expected": "code/code-tasks-001.md"
+    },
+    {
+      "id": "semantic-visual",
+      "mode": "vsearch",
+      "query": "Static picture showing three counters, not an interactive application",
+      "expected": "visual/vis-tasks-001.md"
+    }
+  ],
+  "topK": 3
+}

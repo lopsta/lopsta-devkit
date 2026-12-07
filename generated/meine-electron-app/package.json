@@ -1,0 +1,80 @@
+{
+  "name": "meine-electron-app",
+  "productName": "Lopsta Electron Qualification",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": ".vite/build/main.cjs",
+  "description": "Isolated Forge Redux IPC qualification candidate",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "test": "node --test tests/*.test.mjs",
+    "test:runtime": "node scripts/runtime-test.mjs"
+  },
+  "dependencies": {
+    "@lopsta/electron-ipc": "file:vendor/lopsta-electron-ipc-0.1.0.tgz"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "8.0.1",
+    "@electron-forge/plugin-vite": "8.0.1",
+    "@electron-forge/maker-zip": "8.0.1",
+    "@reduxjs/toolkit": "2.15.0",
+    "react-redux": "9.3.1",
+    "electron": "44.3.0",
+    "vite": "8.2.2",
+    "@vitejs/plugin-react": "6.1.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-router-dom": "7.18.3",
+    "@mui/material": "9.4.0",
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "playwright": "1.65.1"
+  },
+  "config": {
+    "forge": {
+      "packagerConfig": {
+        "asar": true
+      },
+      "makers": [
+        {
+          "name": "@electron-forge/maker-zip",
+          "platforms": [
+            "win32"
+          ]
+        }
+      ],
+      "plugins": [
+        {
+          "name": "@electron-forge/plugin-vite",
+          "config": {
+            "build": [
+              {
+                "entry": "src/main.js",
+                "config": "vite.main.config.mjs",
+                "target": "main"
+              },
+              {
+                "entry": "src/preload.js",
+                "config": "vite.preload.config.mjs",
+                "target": "preload"
+              }
+            ],
+            "renderer": [
+              {
+                "name": "main_window",
+                "config": "vite.renderer.config.mjs"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

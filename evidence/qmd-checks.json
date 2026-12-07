@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-11-19T22:12:24.832Z",
+  "complete": false,
+  "passed": false,
+  "checks": [
+    {
+      "id": "qmd-config",
+      "ok": false,
+      "status": "blocked",
+      "reason": "QMD_PREREQUISITE_UNREADABLE",
+      "error": "Cannot read package config \\\\?\\D:\\engineering\\2026\\11__November\\test-lopsta-devkit\\node_modules\\yaml\\package.json: unknown error."
+    }
+  ]
+}

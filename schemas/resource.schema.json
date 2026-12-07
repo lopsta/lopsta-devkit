@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lopsta.invalid/schemas/resource.schema.json",
+  "title": "LOPSTA Wiki Resource v0.2",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "title",
+    "summary",
+    "version",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(DOC|SPEC|STD|CODE|VIS|ACT)-[A-Z0-9]+(-[A-Z0-9]+)*-[0-9]{3}$"
+    },
+    "type": {
+      "enum": [
+        "document",
+        "code",
+        "visual",
+        "action"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[A-Za-z0-9.-]+)?$"
+    },
+    "schemaVersion": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "candidate",
+        "approved",
+        "deprecated"
+      ]
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "technologies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "visualLevel": {
+      "enum": [
+        "V1",
+        "V2",
+        "V3"
+      ]
+    },
+    "delivery": {
+      "enum": [
+        "package",
+        "module",
+        "template",
+        "example"
+      ]
+    },
+    "permissions": {
+      "enum": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "artifact": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "target"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "dependsOn",
+              "implements",
+              "illustrates",
+              "supersedes",
+              "relatedTo"
+            ]
+          },
+          "target": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "visual": {
+      "type": "object"
+    }
+  }
+}

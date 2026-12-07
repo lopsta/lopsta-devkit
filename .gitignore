@@ -1,0 +1,11 @@
+node_modules/
+qualification/npm-cache/
+qualification/generator/artifacts/
+.qmd/cache/
+.qmd/*.sqlite*
+.qmd/*.lock
+.qmd/models/
+.qmd/.qmd-embed.lock
+generated/meine-electron-app/node_modules/
+qualification/electron/node_modules/
+qualification/electron/out/

@@ -1,0 +1,6 @@
+# technologies: electron
+
+- [DOC-ELECTRON-QUALIFICATION-001](../../../documents/doc-electron-qualification-001.md) — Forge-Redux-Kandidat mit originalem IPC, eigenem Lockfile und getrennten Laufzeitnachweisen. [candidate]
+- [DOC-ELECTRON-START-001](../../../documents/doc-electron-start-001.md) — Schrittweiser Kandidatenplan vom lokalen Werkzeugstand zur geprüften Electron-Vorlage. [candidate]
+- [DOC-KANTOOR-IPC-001](../../../documents/doc-kantoor-ipc-001.md) — Belegte Paket-Einstiegspunkte für Main, Preload und Renderer. [candidate]
+- [DOC-KANTOOR-REFERENCE-001](../../../documents/doc-kantoor-reference-001.md) — Quellgebundene Bestandsaufnahme von Stack, Build und Nachweisgrenzen. [candidate]

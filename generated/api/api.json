@@ -1,0 +1,60 @@
+[
+  {
+    "file": "development-doctor.mjs",
+    "exports": [
+      {
+        "name": "developmentDoctor",
+        "kind": "function",
+        "params": [
+          "root"
+        ],
+        "description": "Diagnose prerequisites for explicitly authorized local candidate generation only.\nReads the exact template evidence and probes Node/npm availability. Publication,\nidentity, QMD and OS certification are outside this bounded diagnostic scope.\nA passing result does not assert network permission or installation/build success\nfor a newly generated project. Does not write files or execute evidence commands.",
+        "line": 14,
+        "tags": [
+          "param",
+          "returns"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "file": "qualification-doctor.mjs",
+    "exports": [
+      {
+        "name": "qualificationDoctor",
+        "kind": "function",
+        "params": [
+          "root"
+        ],
+        "description": "Diagnose the specific reviewed Electron candidate without granting publication.\nPins the reviewed manifest digest in code and verifies all 42 referenced files.\nThis mutable local consumer is not an external trust anchor. It reads evidence,\nnever executes its commands, and does not repeat the historical runtime tests.\nMissing, changed or inaccessible evidence becomes BLOCKED rather than throwing.\nThe user decision is reported as a local transcription, not authenticated identity.",
+        "line": 20,
+        "tags": [
+          "param",
+          "returns"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "file": "tasks.mjs",
+    "exports": [
+      {
+        "name": "summarizeTasks",
+        "kind": "function",
+        "params": [
+          "tasks"
+        ],
+        "description": "Count open and completed tasks without modifying the input or accessing files.",
+        "line": 7,
+        "tags": [
+          "param",
+          "returns",
+          "throws"
+        ]
+      }
+    ],
+    "errors": []
+  }
+]

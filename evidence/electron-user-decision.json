@@ -1,0 +1,14 @@
+{
+  "status": "user-decision-recorded",
+  "source": "User message in the current Codex conversation",
+  "verbatim": "setzte fort. Freigabe wird erteilt.",
+  "actor": "requesting user; no separately verified identity asserted",
+  "decision": "granted",
+  "subject": "Electron review package presented in the preceding completed stage",
+  "manifest": "qualification/release/review-package.candidate.json",
+  "manifestSha256": "86f5e13da4000a3ad0166e583665ce1cc7b568e44a396a9a2c7abffea2208011",
+  "scopeInterpretation": "Accept the presented bounded Windows x64 qualification and continue implementation; no production security acceptance inferred",
+  "recordKind": "agent transcription of an actual user decision, not an authenticated publication receipt",
+  "externalIdentityVerified": false,
+  "protectedPublicationCompleted": false
+}

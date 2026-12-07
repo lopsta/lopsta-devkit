@@ -1,0 +1,9 @@
+{
+  "id":"electron-react-standard",
+  "version":"0.2.0",
+  "status":"candidate",
+  "purpose":"Populate from a real verified application; no speculative library versions allowed",
+  "versions":{},
+  "evidence":{"testsPassed":false},
+  "unresolved":"Real stack versions, Forge/Vite packaging and npm lockfile verification"
+}

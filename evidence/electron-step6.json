@@ -1,0 +1,26 @@
+{
+  "scope": "local-development",
+  "publicationVerified": false,
+  "generatedFilesVerified": 19,
+  "developmentRuntime": {
+    "startedAt": "2026-12-07T15:04:46.996Z",
+    "ok": true,
+    "stdout": "> Checking your system\r\n> Checking package manager version\r\n√ Found npm@12.2.3\r\n√ Checking your system\r\n16:05:02 [@electron-forge/plugin-vite] target built src/preload.js\n16:05:02 [@electron-forge/plugin-vite] target built src/main.js\n\r\n16:05:02 [vite] (client) [optimizer] bundling dependencies...\n",
+    "stderr": "\r\nDevTools listening on ws://127.0.0.1:62203/devtools/browser/40010e28-0be9-44ec-a5da-7bab8653f7c7\r\n",
+    "errors": [],
+    "url": "http://localhost:5173/",
+    "cleanup": {
+      "exitCode": 0,
+      "output": "ERFOLGREICH: Der Prozess mit PID 19876 (untergeordnetem Prozess von PID 908) wurde beendet.\r\nERFOLGREICH: Der Prozess mit PID 5020 (untergeordnetem Prozess von PID 908) wurde beendet.\r\nERFOLGREICH: Der Prozess mit PID 5200 (untergeordnetem Prozess von PID 908) wurde beendet.\r\nERFOLGREICH: Der Prozess mit PID 18068 (untergeordnetem Prozess von PID 19108) wurde beendet.\r\nERFOLGREICH: Der Prozess mit PID 20448 (untergeordnetem Prozess von PID 19108) wurde beendet.\r\nERFOLGREICH: Der Prozess mit PID 908 (untergeordnetem Prozess von PID 19108) wurde beendet.\r\nERFOLGREICH: Der Prozess mit PID 7300 (untergeordnetem Prozess von PID 25708) wurde beendet.\r\nERFOLGREICH: Der Prozess mit PID 19108 (untergeordnetem Prozess von PID 25708) wurde beendet.\r\nERFOLGREICH: Der Prozess mit PID 25708 (untergeordnetem Prozess von PID 23620) wurde beendet.\r\n",
+      "error": ""
+    },
+    "finishedAt": "2026-12-07T15:05:08.781Z"
+  },
+  "rootTestsPassed": 28,
+  "syntaxFilesChecked": 32,
+  "wikiResourcesChecked": 8,
+  "indexCheck": true,
+  "docsValidate": true,
+  "doctorDevelopmentExit": 0,
+  "doctorGeneralExit": 2
+}

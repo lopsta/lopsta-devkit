@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {generateProject} from './generate.mjs';
+import {createTestPublication} from './test-publication.mjs';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const artifacts = path.join(root, 'qualification/generator/artifacts');
+fs.mkdirSync(artifacts, {recursive: true});
+const publicationDirectory = path.join(artifacts, 'test-publication');
+const policy = createTestPublication(root, publicationDirectory);
+const result = generateProject({publicationDirectory, policy, destinationParent: artifacts, name: 'electron-generated-example'});
+console.log(JSON.stringify({testOnly: true, ...result}, null, 2));

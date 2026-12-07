@@ -1,0 +1,7 @@
+{
+  "status": "candidate-reference-copy",
+  "source": "../lopsta-devkit-v0.2/src/governance/trust.mjs",
+  "file": "trust.mjs",
+  "sha256": "a2ffef676cd4477eb7b532041478aed54eb9d715aa5f658bb2c62223d3dd8b3b",
+  "usage": "Byte-identical canonicalJson implementation; no active governance replacement"
+}

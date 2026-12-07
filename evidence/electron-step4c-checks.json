@@ -1,0 +1,100 @@
+{
+  "scope": "Isolated signed publisher/consumer candidate",
+  "userInstruction": "Setze fort. Ist freigegeben.",
+  "productionPublication": false,
+  "testSigners": "Ephemeral in-memory fixture keys only; no production identity",
+  "publicationTests": {
+    "passed": 7,
+    "failed": 0,
+    "realInventoryFiles": 42,
+    "realArtifactCopied": true
+  },
+  "sourceCheck": {
+    "tool": "unchanged inspectJavaScript",
+    "files": [
+      "publication.mjs",
+      "publication.test.mjs",
+      "reference/trust.mjs"
+    ],
+    "errors": []
+  },
+  "checks": [
+    {
+      "command": "npm test",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "001cd0",
+        "wall_time_seconds": 4.0796512,
+        "exit_code": 0,
+        "original_token_count": 557,
+        "output": "npm notice run test-lopsta-devkit@0.1.0 test\nnpm notice run node --test tests/*.test.mjs\n✔ local CLI resolves known IDs and public APIs without the sibling CLI (881.9036ms)\n✔ local CLI rejects other repositories and unsupported publication commands (234.1634ms)\n✔ candidate preview does not write; invalid validation levels cannot pass (238.92ms)\n✔ vendored validators and Kantoor snapshot match their captured byte hashes (172.1431ms)\n✔ CLI refuses a junction-backed wiki before index generation (140.6565ms)\n✔ interrupted downloads resume only missing ranges and publish after hash verification (250.8377ms)\n✔ corrupt checkpointed ranges are downloaded again (149.7399ms)\n✔ preallocated legacy partial files are not mistaken for completed models (77.5038ms)\n✔ wrong Content-Range is rejected even when response length matches (25.0233ms)\n✔ transient HTTP errors are retried (174.9231ms)\n✔ incorrect final SHA-256 never publishes a model and resets checkpoints (80.5791ms)\n✔ fully downloaded partial files are published without downloading again (11.754ms)\n✔ corrupt published models are preserved separately and repaired (62.9972ms)\n✔ signed snapshot is independently consumable; published bytes and versions are immutable by convention (101.3127ms)\n✔ wrong signer, scope, version and unsigned consent fail before creating output (15.4319ms)\n✔ source mutation and absent completion marker are rejected (37.4436ms)\n✔ receipt or manifest mutation is detected by consumer (107.6624ms)\n✔ canonical signing reference remains byte-identical to captured provenance (3.8629ms)\n✔ real 42-file review package can be staged and consumed with a test-only signer (1754.9212ms)\n✔ junction publication parents are rejected without writing through them (10.5903ms)\n✔ doctor recognizes retained real evidence but never promotes chat consent to publication (407.6661ms)\n✔ missing or forged manifests cannot turn runtime evidence green (20.2524ms)\n✔ counts tasks without changing the input (3.9566ms)\n✔ empty list is valid (0.3111ms)\n✔ invalid inputs fail explicitly (0.8857ms)\nℹ tests 25\nℹ suites 0\nℹ pass 25\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 2279.532\n"
+      }
+    },
+    {
+      "command": "npm run lint:syntax",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "0bb755",
+        "wall_time_seconds": 9.3964777,
+        "exit_code": 0,
+        "original_token_count": 61,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\nnpm notice run test-lopsta-devkit@0.1.0 lint:syntax\nnpm notice run node scripts/check-js.mjs\n{\n  \"ok\": true,\n  \"checked\": 29,\n  \"failures\": []\n}\n"
+      }
+    },
+    {
+      "command": "npm run index:check",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "a7b9c2",
+        "wall_time_seconds": 7.38012,
+        "exit_code": 0,
+        "original_token_count": 61,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\nnpm notice run test-lopsta-devkit@0.1.0 index:check\nnpm notice run node scripts/devkit.mjs wiki index --check\n{\n  \"ok\": true,\n  \"changed\": []\n}\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs docs validate",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "086579",
+        "wall_time_seconds": 1.7734371,
+        "exit_code": 0,
+        "original_token_count": 77,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"ok\": true,\n  \"checks\": [\n    {\n      \"name\": \"wiki-content\",\n      \"ok\": true,\n      \"details\": []\n    },\n    {\n      \"name\": \"jsdoc-ast\",\n      \"ok\": true,\n      \"details\": []\n    }\n  ],\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs docs api",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "658a0c",
+        "wall_time_seconds": 1.7629969,
+        "exit_code": 0,
+        "original_token_count": 33,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"files\": 2,\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "command": "node bin/devkit.mjs wiki validate --level complete",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "e0897e",
+        "wall_time_seconds": 1.5061062,
+        "exit_code": 0,
+        "original_token_count": 37,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\n  \"ok\": true,\n  \"count\": 8,\n  \"errors\": []\n}\n"
+      }
+    },
+    {
+      "command": "node --input-type=module -e \"import {spawnSync} from 'node:child_process'; const r=spawnSync(process.execPath,['bin/devkit.mjs','doctor'],{encoding:'utf8'}); console.log(JSON.stringify({exitCode:r.status,stdout:r.stdout,stderr:r.stderr}));\"",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "59e248",
+        "wall_time_seconds": 3.3405324,
+        "exit_code": 0,
+        "original_token_count": 582,
+        "output": "Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.\r\n{\"exitCode\":2,\"stdout\":\"[\\n  {\\n    \\\"component\\\": \\\"node\\\",\\n    \\\"status\\\": \\\"AVAILABLE\\\",\\n    \\\"detail\\\": \\\"exit=0 v24.22.1\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"npm\\\",\\n    \\\"status\\\": \\\"AVAILABLE\\\",\\n    \\\"detail\\\": \\\"exit=0 11.19.1\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"codex\\\",\\n    \\\"status\\\": \\\"AVAILABLE\\\",\\n    \\\"detail\\\": \\\"exit=0 Codex CLI\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"qmd\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"spawnSync qmd ENOENT\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"git\\\",\\n    \\\"status\\\": \\\"AVAILABLE\\\",\\n    \\\"detail\\\": \\\"exit=0 git version 2.51.0.windows.1\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"git-repository\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"Project is not a Git repository; task worktrees cannot run\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"windows-sandbox-verification\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"Detected win32 10.0.26300; independent OS boundary and human-identity evidence missing\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"v3-playwright-storybook\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"No verified component interaction and screenshot-baseline evidence supplied\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"electron-review-integrity\\\",\\n    \\\"status\\\": \\\"VERIFIED\\\",\\n    \\\"detail\\\": \\\"42 files match reviewed manifest 86f5e13da4000a3ad0166e583665ce1cc7b568e44a396a9a2c7abffea2208011\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"original-ipc-source\\\",\\n    \\\"status\\\": \\\"VERIFIED\\\",\\n    \\\"detail\\\": \\\"Original IPC archive and captured provenance bound to reviewed bytes; no publication implied\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"ipc-electron-integration\\\",\\n    \\\"status\\\": \\\"VERIFIED\\\",\\n    \\\"detail\\\": \\\"Recorded Windows x64 built, packaged and development tests verified by hash; not rerun by doctor\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"user-release-decision\\\",\\n    \\\"status\\\": \\\"RECORDED\\\",\\n    \\\"detail\\\": \\\"User granted approval in chat; local transcription only, not an authenticated publication receipt\\\"\\n  },\\n  {\\n    \\\"component\\\": \\\"approved-electron-profile\\\",\\n    \\\"status\\\": \\\"BLOCKED\\\",\\n    \\\"detail\\\": \\\"Technical candidate and chat decision do not supply a protected publisher receipt; no approved resource is published\\\"\\n  }\\n]\\n\",\"stderr\":\"\"}\n"
+      }
+    }
+  ]
+}
